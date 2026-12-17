@@ -1,0 +1,2252 @@
+[
+  {
+    "name": "分列关联与判定",
+    "trigger": "模块负责比较意图和行为，关联证据先决定比较对象。",
+    "must_preserve": [
+      "先确定选项和行为的关联。",
+      "判定阶段比较实际行为和意图。"
+    ],
+    "reject_if": "如果判定并不依赖所列关联产物，串联描述会使因果关系失真。",
+    "observed_variant": "检查框内上下列 Correlation 与 Check，无独立连接。",
+    "can_change": [
+      "可用两个带输出的小框或职责表。"
+    ],
+    "substitution": "用两行职责表标明所得对应及其消费方，职责仍清楚，流程需读表。",
+    "reading_cost": "比单名称多占一项职责说明。",
+    "layout_cost": null,
+    "evidence_ids": [
+      "E1",
+      "E4",
+      "E5"
+    ],
+    "status": "single_source",
+    "id": "S002-P2-MP1",
+    "track": "P2",
+    "paper": "S002",
+    "source": "deep/S002/P2/withdrawal-consistency-check/modules.json",
+    "scope": "图 3 的 Inconsistency Check 外框与输入、输出。检查过程仅讨论隐私审计的职责与证据。",
+    "evidence": [
+      {
+        "location": "第 4 页图 3 右侧整图及放大局部。",
+        "source_type": "原图"
+      },
+      {
+        "location": "第 6–7 页 §3.4.1。",
+        "source_type": "正文"
+      },
+      {
+        "location": "第 6 页 §3.4 总述，第 7 页 §3.4.2。",
+        "source_type": "正文"
+      }
+    ]
+  },
+  {
+    "name": "优先展开进入检查的证据字段",
+    "trigger": "总览旨在理解输入可比性及内部职责，不要求复算判定。",
+    "must_preserve": [
+      "区分证据类型和对齐模式。",
+      "保留关联与判定的不同职责。"
+    ],
+    "reject_if": "若阅读任务是验证为何某观察被判定不一致，只列证据字段与职责不够。",
+    "observed_variant": "E2 的两个三元组给出字段，E1 的内部只列名称。",
+    "can_change": [
+      "可改为列头或短注，省略机制细节。"
+    ],
+    "substitution": "只保留对象名，仍可识别两输入，读者失去数据与实体字段的比较提示。",
+    "reading_cost": "开放字段会增加输入框宽度。",
+    "layout_cost": null,
+    "evidence_ids": [
+      "E1",
+      "E2",
+      "E4",
+      "E5"
+    ],
+    "status": "single_source",
+    "id": "S002-P2-MP2",
+    "track": "P2",
+    "paper": "S002",
+    "source": "deep/S002/P2/withdrawal-consistency-check/modules.json",
+    "scope": "图 3 的 Inconsistency Check 外框与输入、输出。检查过程仅讨论隐私审计的职责与证据。",
+    "evidence": [
+      {
+        "location": "第 4 页图 3 右侧整图及放大局部。",
+        "source_type": "原图"
+      },
+      {
+        "location": "第 4 页图 3 右部，沿虚线核对落点。",
+        "source_type": "原图"
+      },
+      {
+        "location": "第 6–7 页 §3.4.1。",
+        "source_type": "正文"
+      },
+      {
+        "location": "第 6 页 §3.4 总述，第 7 页 §3.4.2。",
+        "source_type": "正文"
+      }
+    ]
+  },
+  {
+    "name": "用可独立查找的视觉线索显示基线增量",
+    "trigger": "基线处理链需继续可读，扩展组件有相对于基线的身份且可逐项编号。",
+    "must_preserve": [
+      "读者能恢复基线处理阶段。",
+      "能辨识可索引的新增部件。",
+      "能对应图中部件与正文引用。"
+    ],
+    "reject_if": "若基线与扩展并无技术区别或同一组件有多种变更角色却没有逐项映射，统一强化会把重要程度或对象状态误读为新增类别。",
+    "observed_variant": "两张子图的编号变更框使用深灰反白，浅框保留原链。E5 两个部件样点的灰度近似均为 66，大区底分别为 204 与 153。",
+    "can_change": [
+      "允许同色系深浅变化。",
+      "编号可用角标或短前缀。",
+      "深框与基础链的实际灰度依版面调整。"
+    ],
+    "substitution": "改用统一浅底，在扩展框内保留加号样式的类别标和编号。语义可恢复，失去连续的面状突出，编号仍可追查。",
+    "reading_cost": "需要同时给黑、白文字保持可见反差。增加大面积深底时需留意其它信息是否抢占主线。",
+    "layout_cost": null,
+    "evidence_ids": [
+      "E1",
+      "E2",
+      "E3",
+      "E4",
+      "E5",
+      "E6"
+    ],
+    "status": "single_source",
+    "id": "S003-P5-VP1",
+    "track": "P5",
+    "paper": "S003",
+    "source": "deep/S003/P5/moncheri-change-highlights/visual.json",
+    "scope": "第 5 页通栏图 3(a–b)。核对两个子图的组件灰阶、圈注和空间层次。子图注仅作来源。",
+    "evidence": [
+      {
+        "location": "第 5 页图 3(a)，整页与原 PDF 5× 核对右半。",
+        "source_type": "原图"
+      },
+      {
+        "location": "第 5 页图 3(b)，原 PDF 5× 核对上排及其下部。",
+        "source_type": "原图"
+      },
+      {
+        "location": "第 5 页图 3(a) 与 3(b) 的子图注。",
+        "source_type": "图注"
+      },
+      {
+        "location": "第 5 页 §3.3 首引图 3。",
+        "source_type": "正文"
+      },
+      {
+        "location": "第 5 页图 3 两子图，原 PDF 5× 裁片像素，坐标从裁片左上起。",
+        "source_type": "测量"
+      },
+      {
+        "location": "第 5 页图 3(a) 左侧与中部，原 PDF 5×。",
+        "source_type": "原图"
+      }
+    ]
+  },
+  {
+    "name": "区分选择入口与变更索引的标签系统",
+    "trigger": "入口选项与新增部件各有独立的引用需求。读者必须能在不改变流程的情况下分辨标记职责。",
+    "must_preserve": [
+      "入口类别可辨。",
+      "变更项及其正文索引可辨。",
+      "标记身份不会被误读成流程先后。"
+    ],
+    "reject_if": "如果标记实际属于同一个必须全图连续追踪的阶段序列，拆成两套字符体系会掩盖顺序。",
+    "observed_variant": "圈字母位于三类使用入口外侧，圈数字在新增框内。处理器圈号沿版面并非从小到大。",
+    "can_change": [
+      "可改用短前缀或不同轮廓。",
+      "允许调整框内外位置，只要归属稳定。"
+    ],
+    "substitution": "将两类改成带语义前缀的文本标记，分别写作入口和变更，放在各自标签旁。仍能追查正文，但新增文字占用更多内距。",
+    "reading_cost": "小框中圈注和正文标签会争空间，必要时改用等义的框外索引。",
+    "layout_cost": null,
+    "evidence_ids": [
+      "E1",
+      "E2",
+      "E3",
+      "E6"
+    ],
+    "status": "single_source",
+    "id": "S003-P5-VP2",
+    "track": "P5",
+    "paper": "S003",
+    "source": "deep/S003/P5/moncheri-change-highlights/visual.json",
+    "scope": "第 5 页通栏图 3(a–b)。核对两个子图的组件灰阶、圈注和空间层次。子图注仅作来源。",
+    "evidence": [
+      {
+        "location": "第 5 页图 3(a)，整页与原 PDF 5× 核对右半。",
+        "source_type": "原图"
+      },
+      {
+        "location": "第 5 页图 3(b)，原 PDF 5× 核对上排及其下部。",
+        "source_type": "原图"
+      },
+      {
+        "location": "第 5 页图 3(a) 与 3(b) 的子图注。",
+        "source_type": "图注"
+      },
+      {
+        "location": "第 5 页图 3(a) 左侧与中部，原 PDF 5×。",
+        "source_type": "原图"
+      }
+    ]
+  },
+  {
+    "name": "让中间产物显露表示类别",
+    "trigger": "主流程的关键交接包括不同形式的中间产物，读者需确认当前产物的表示类别，具体数据值由正文说明。",
+    "must_preserve": [
+      "各中间产物的类别可辨。",
+      "读者可恢复哪些节点代表产物。"
+    ],
+    "reject_if": "若任务必须核对真实样本的字段值或图拓扑，抽象剪影会让读者误以为可见格子和节点代表全部数据。",
+    "observed_variant": "目标补丁用折角页，PatchCPG 用节点边，嵌入用带花括号的方格。",
+    "can_change": [
+      "线条颜色、示意单元数、局部轮廓。",
+      "类名可以用准确的通用术语。"
+    ],
+    "substitution": "改成带对象类别短标签的文字框，仍可辨别三类产物，代价是难以从轮廓先识别类别。",
+    "reading_cost": "逐类保留局部结构需要少量版面，避免读者依赖整图顺序猜类别。",
+    "layout_cost": null,
+    "evidence_ids": [
+      "E1",
+      "E2",
+      "E4",
+      "E5",
+      "E6"
+    ],
+    "status": "single_source",
+    "id": "S006-P4-GP1",
+    "track": "P4",
+    "paper": "S006",
+    "source": "deep/S006/P4/graphspd-symbols/primitives.json",
+    "scope": "图 1 中五个按对象或处理角色命名的局部图元。只分析图元表示及标签。",
+    "evidence": [
+      {
+        "location": "第 3 页图 1，右栏。整页及原 PDF 6× 裁图。",
+        "source_type": "原图"
+      },
+      {
+        "location": "第 3 页图 1，放大对照 PatchCPG 与 PatchGNN Detection Model。",
+        "source_type": "原图"
+      },
+      {
+        "location": "第 3 页 §III-A 首引图 1 及工作流段。",
+        "source_type": "正文"
+      },
+      {
+        "location": "第 3 页 §III-A Mapping Patches to PatchCPGs。",
+        "source_type": "正文"
+      },
+      {
+        "location": "第 3 页图 1，左右端点和中部格子，放大对照。",
+        "source_type": "原图"
+      }
+    ]
+  },
+  {
+    "name": "区分类似图结构的产物与处理者",
+    "trigger": "数据表示及处理者都与同一种结构相关，读者必须知道哪个被传递以及哪个负责得出结论。",
+    "must_preserve": [
+      "中间图是数据表示。",
+      "检测模型消费数值表示并产生预测。"
+    ],
+    "reject_if": "若两个对象实际上都是数据且没有执行者区别，借局部外形暗示其中一个执行处理会误导。",
+    "observed_variant": "PatchCPG 用一幅节点图及名称，模型用叠置板上的节点缩图与 Detection Model 标签。",
+    "can_change": [
+      "模型可用专用框或其他处理者轮廓。",
+      "局部叠置数量、节点颜色与图案。"
+    ],
+    "substitution": "保留两者的局部名称并在模型标签追加分类器角色词，使用不同轮廓的等义文字图元。代价是短标签占用更多横向空间。",
+    "reading_cost": "角色词在灰度下仍可用，低分辨率时需要为标签保留空间。",
+    "layout_cost": null,
+    "evidence_ids": [
+      "E1",
+      "E2",
+      "E4"
+    ],
+    "status": "single_source",
+    "id": "S006-P4-GP2",
+    "track": "P4",
+    "paper": "S006",
+    "source": "deep/S006/P4/graphspd-symbols/primitives.json",
+    "scope": "图 1 中五个按对象或处理角色命名的局部图元。只分析图元表示及标签。",
+    "evidence": [
+      {
+        "location": "第 3 页图 1，右栏。整页及原 PDF 6× 裁图。",
+        "source_type": "原图"
+      },
+      {
+        "location": "第 3 页图 1，放大对照 PatchCPG 与 PatchGNN Detection Model。",
+        "source_type": "原图"
+      },
+      {
+        "location": "第 3 页 §III-A 首引图 1 及工作流段。",
+        "source_type": "正文"
+      }
+    ]
+  },
+  {
+    "name": "跨阶段保持角色位置",
+    "trigger": "阶段有稳定的技术划分，同一角色跨阶段出现，读者既要定位当前操作又要比较职责变化。",
+    "must_preserve": "阶段归属与跨阶段的角色同一性。",
+    "reject_if": "角色的身份在阶段交界处替换，而图使用同一角色位置且缺少交接说明时，可能把不同实例当成同一角色实例。",
+    "observed_variant": "原图角色轴竖排、阶段带向下排列。登记和交易共享卡轴，核销与审计沿用同一角色基准。",
+    "can_change": "可转置轴向、改阶段数量或对局部加外部索引。",
+    "substitution": "把各阶段改成独立的并列面板并重复角色名，职责仍可恢复，但读者要重新匹配角色。",
+    "reading_cost": null,
+    "layout_cost": "不活跃角色仍占画幅。长说明需要预留轴间空间。",
+    "evidence_ids": [
+      "R1",
+      "R2",
+      "R4",
+      "R5",
+      "R7",
+      "W2",
+      "W3"
+    ],
+    "status": "single_source",
+    "id": "S012-P1-L1",
+    "track": "P1",
+    "paper": "S012",
+    "source": "deep/S012/P1/role-stage-matrix/layout.json",
+    "scope": "图 2 全图。区域以可见主体轴和阶段带定位，排除图注、页边距及同页图 3–4。",
+    "evidence": []
+  },
+  {
+    "name": "为少数参与方预留共享操作区",
+    "trigger": "同一阶段含可概括的联合操作，参与方可确定，读者只需从总览定位这些参与者。",
+    "must_preserve": "联合操作的参与端点与其所在阶段。",
+    "reject_if": "联合操作必须区分每步不同的接收方或非参与角色被包入共享区且无端点标记时，共享范围会掩盖分工。",
+    "observed_variant": "登记框跨登记站和卡，交易框跨卡和商户，输入输出式靠各角色一侧。",
+    "can_change": "可改为独立操作区加明确端点标记，或缩减旁注。",
+    "substitution": "把操作移到阶段的侧边并用带角色名的短引线返回。保留归属，但占侧边空间并增加视线往返。",
+    "reading_cost": null,
+    "layout_cost": "相邻角色容易合用窄区，跨远端要为边界和标签预留空间。",
+    "evidence_ids": [
+      "R4",
+      "R5",
+      "R8",
+      "R9",
+      "R10",
+      "F1",
+      "F3",
+      "W1"
+    ],
+    "status": "single_source",
+    "id": "S012-P1-L2",
+    "track": "P1",
+    "paper": "S012",
+    "source": "deep/S012/P1/role-stage-matrix/layout.json",
+    "scope": "图 2 全图。区域以可见主体轴和阶段带定位，排除图注、页边距及同页图 3–4。",
+    "evidence": []
+  },
+  {
+    "name": "在表示转换中保留来源提示",
+    "trigger": "输入有多个需要保留的来源组，处理过程重排数据，并以一种新的属性再归并。",
+    "must_preserve": [
+      "原始来源类别可追踪。",
+      "新的锁集等技术类别与数据来源相区别。"
+    ],
+    "reject_if": "如果新表示不保留可确认的来源对应，重复来源标记会让读者错误认为还能按来源追溯。",
+    "observed_variant": "蓝、粉、浅橙跨轨迹、稳定集和合列重复。L₂ 接收不同色段。",
+    "can_change": [
+      "可换纹理、标志或简短来源标签。",
+      "来源色不必延续到新分类的结果。"
+    ],
+    "substitution": "以不同形状或带短码的色块替代颜色，保留来源独立与重新归组，代价是少量阅读和空间。",
+    "reading_cost": "缩小时需保护可辨差异。若要查具体一条记录，应增加稳定的标识。",
+    "layout_cost": null,
+    "evidence_ids": [
+      "E1",
+      "E2",
+      "E3",
+      "E4"
+    ],
+    "status": "single_source",
+    "id": "S013-P5-VP1",
+    "track": "P5",
+    "paper": "S013",
+    "source": "deep/S013/P5/pla-visual-grouping/visual.json",
+    "scope": "第 5 页图 4 的通栏流程、局部色组与底部标尺。仅分析防御性数据竞争检测总览的视觉变量。",
+    "evidence": [
+      {
+        "location": "第 5 页图 4 左和中部，原 PDF 5×。",
+        "source_type": "原图"
+      },
+      {
+        "location": "第 5 页图 4 中下部至右部，5× 核对格列、箭尖与文字。",
+        "source_type": "原图"
+      },
+      {
+        "location": "第 5 页图 4 图注。",
+        "source_type": "图注"
+      },
+      {
+        "location": "第 5 页 PLA Workflow 首引图 4，第 6 页 §3.2 与第 7 页 §3.3.2。",
+        "source_type": "正文"
+      }
+    ]
+  },
+  {
+    "name": "在固定对象布局中给阶段标注统一范围线",
+    "trigger": "对象与主要阶段的技术粒度不同，读者需知道某阶段涵盖的对象与其起止范围，主布局已固定。",
+    "must_preserve": [
+      "对象名称可就近读取。",
+      "阶段标签及其覆盖范围可识别。"
+    ],
+    "reject_if": "若某阶段与另一个阶段有真实重叠或并发，非重叠的连续范围带会暗示互斥或先后。",
+    "observed_variant": "正文对象维持近物文字，四个阶段在下沿以黑色括线和短刻度明确。",
+    "can_change": [
+      "可换为淡背衬带、短括号或并列范围框。",
+      "可更改上边或下边位置，前提是不改变已有主区布局。"
+    ],
+    "substitution": "用同一注释带上的淡底范围块取代黑括线，保留阶段边界，可能增加可见面状重量。",
+    "reading_cost": "需要一行独立的底带净空，阶段名长度过大可改为短标签。",
+    "layout_cost": null,
+    "evidence_ids": [
+      "E1",
+      "E2",
+      "E5",
+      "E7"
+    ],
+    "status": "single_source",
+    "id": "S013-P5-VP2",
+    "track": "P5",
+    "paper": "S013",
+    "source": "deep/S013/P5/pla-visual-grouping/visual.json",
+    "scope": "第 5 页图 4 的通栏流程、局部色组与底部标尺。仅分析防御性数据竞争检测总览的视觉变量。",
+    "evidence": [
+      {
+        "location": "第 5 页图 4 左和中部，原 PDF 5×。",
+        "source_type": "原图"
+      },
+      {
+        "location": "第 5 页图 4 中下部至右部，5× 核对格列、箭尖与文字。",
+        "source_type": "原图"
+      },
+      {
+        "location": "第 5 页图 4 整页及裁片下缘。",
+        "source_type": "原图"
+      },
+      {
+        "location": "第 5 页 §3 工作流及第 7 页 §3.3.3。",
+        "source_type": "正文"
+      }
+    ]
+  },
+  {
+    "name": "为反向的管理与状态上报分别标注载荷",
+    "trigger": "一端配置资源，另一端在运行中报告状态，读者需要分别辨认发起端及条件。",
+    "must_preserve": [
+      "资源管理与进位状态的方向和内容可区分。",
+      "触发条件仅赋给有证据的关系。"
+    ],
+    "reject_if": "如果证据只确认两面互通且内容未知，用具体向下载荷和向上载荷会暗示未经证实的协议分工。",
+    "observed_variant": "P4、P5 向下共享 Resource Allocation，P6 向上写 Carry flags。",
+    "can_change": [
+      "可并排与分色，也可只用方向和标签。",
+      "不规定每类关系必须画几条箭。"
+    ],
+    "substitution": {
+      "change": "各自换成常规细箭并在中段沿线写载荷。",
+      "retained": "仍恢复两个方向、两类载荷和组级端点。",
+      "loss": "视觉权重降低，交叉处更依赖线标。"
+    },
+    "reading_cost": "独立箭及边注占两条通道，需要避免标签覆盖其他交互。",
+    "layout_cost": null,
+    "evidence_ids": [
+      "E1",
+      "E2",
+      "E3",
+      "E5",
+      "E6",
+      "E7"
+    ],
+    "status": "single_source",
+    "id": "S035-P3-IP1",
+    "track": "P3",
+    "paper": "S035",
+    "source": "deep/S035/P3/cerberus-two-plane-interaction/interactions.json",
+    "scope": "图 3 中配置、平面间管理与状态关系及流量示意。仅说明防御架构的组级交互。",
+    "evidence": [
+      {
+        "location": "第 4 页图 3 左上至两面边缘。整页及原 PDF 5×。",
+        "source_type": "原图"
+      },
+      {
+        "location": "第 4 页图 3 双平面间，5× 核对边缘及字遮断处。",
+        "source_type": "原图"
+      },
+      {
+        "location": "第 4 页图 3 最下左右。5× 核对每支箭及接触。",
+        "source_type": "原图"
+      },
+      {
+        "location": "第 4 页 §3.4 首引图 3，跨两栏。",
+        "source_type": "正文"
+      },
+      {
+        "location": "第 5 页 §4.2 Co-monitoring。",
+        "source_type": "正文"
+      },
+      {
+        "location": "第 6 页 §4.3 Resource Manager。",
+        "source_type": "正文"
+      }
+    ]
+  },
+  {
+    "name": "让组级标签约束多个图面路径的解读",
+    "trigger": "同一对阶段之间有共同接口语义，读者要辨认大致关系，暂无需恢复内部消息细目。",
+    "must_preserve": [
+      "共同来源与目的阶段。",
+      "所有可见箭的组级标签归属。"
+    ],
+    "reject_if": "如果不同分支对应不同执行方或资源操作并且阅读需要辨认，合并将漏掉实际区别。",
+    "observed_variant": "Resource Allocation 跨在两条近平行向下轮廓所在区域，正文支持组级资源管理。",
+    "can_change": [
+      "可改单箭或在组括号旁写标签。",
+      "可以用局部放大补内部接收者。"
+    ],
+    "substitution": {
+      "change": "将同标签的两条下行箭合为一条组级箭。",
+      "retained": "保留控制平面向交换侧做资源分配。",
+      "loss": "失去原图的两个可见落点提示。若另有明确落点含义，需在页内补回。"
+    },
+    "reading_cost": "组边界和边标需醒目，组级图不能代替接口规格。",
+    "layout_cost": null,
+    "evidence_ids": [
+      "E2",
+      "E5",
+      "E7"
+    ],
+    "status": "single_source",
+    "id": "S035-P3-IP2",
+    "track": "P3",
+    "paper": "S035",
+    "source": "deep/S035/P3/cerberus-two-plane-interaction/interactions.json",
+    "scope": "图 3 中配置、平面间管理与状态关系及流量示意。仅说明防御架构的组级交互。",
+    "evidence": [
+      {
+        "location": "第 4 页图 3 双平面间，5× 核对边缘及字遮断处。",
+        "source_type": "原图"
+      },
+      {
+        "location": "第 4 页 §3.4 首引图 3，跨两栏。",
+        "source_type": "正文"
+      },
+      {
+        "location": "第 6 页 §4.3 Resource Manager。",
+        "source_type": "正文"
+      }
+    ]
+  },
+  {
+    "name": "区分状态读取与对同一对象发起操作",
+    "trigger": "跨边界交互包含外部状态的输入和面向同一对象的控制活动，读者需从架构图辨清语义与方向。",
+    "must_preserve": [
+      "状态从外部对象流向消费方。",
+      "控制由发起方向外部对象发出。",
+      "两者作用于同一外部对象。"
+    ],
+    "reject_if": "若交互仅承诺互通、方向或动作尚未知，画出两个确定的反向关系会暗示已知的一进一出。",
+    "observed_variant": "P2 的粉线携 claims 朝节点管理器，P3 的灰线朝 Rollup，边注列提交相关动作。",
+    "can_change": [
+      "可调整配色、文字层级与路径绕行。",
+      "可用线标代替色相区分。"
+    ],
+    "substitution": {
+      "change": "只把类别的视觉编码换为路径首部的小型文字标记，保留方向及现有载荷、动作标签。",
+      "retained": "读者仍能恢复状态输入和控制输出及其端点。",
+      "loss": "在密集路径中少了色相的连续追踪，必须沿线核对标记。"
+    },
+    "reading_cost": "路径和标签占用边界附近空间。可读性收益限于能分别跟踪两条语义路径。",
+    "layout_cost": null,
+    "evidence_ids": [
+      "E1",
+      "E2",
+      "E4",
+      "E5",
+      "E6",
+      "E7",
+      "E8"
+    ],
+    "status": "single_source",
+    "id": "S043-P3-IP1",
+    "track": "P3",
+    "paper": "S043",
+    "source": "deep/S043/P3/specular-cross-layer-interaction/interactions.json",
+    "scope": "图 6 的模块级交互。保留实线路径、两处共享段和边界穿越。排除区块小图内部线段。",
+    "evidence": [
+      {
+        "location": "第 11 页图 6，L1/L2 横分界附近。原 PDF 6×。",
+        "source_type": "原图"
+      },
+      {
+        "location": "第 11 页图 6，Node manager 右侧至 L1。原 PDF 6×。",
+        "source_type": "原图"
+      },
+      {
+        "location": "第 11 页图 6，客户端搭接区与 L1 下排。原 PDF 6×。",
+        "source_type": "原图"
+      },
+      {
+        "location": "第 11 页图 6 图注。",
+        "source_type": "图注"
+      },
+      {
+        "location": "第 12 页 §5 开头及 §5.1.1–5.1.2。",
+        "source_type": "正文"
+      },
+      {
+        "location": "第 12 页 §5.1.3–5.1.4 明引图 6。",
+        "source_type": "正文"
+      },
+      {
+        "location": "第 12 页 §5.2 L1 bridge。",
+        "source_type": "正文"
+      }
+    ]
+  },
+  {
+    "name": "同源控制路径复用主干",
+    "trigger": "共同发起者有多个明确可区分的接收者，读者需要定位端点但暂不需要辨认每一步执行轨迹。",
+    "must_preserve": [
+      "共用发起者。",
+      "各分支的处理者和动作类别。",
+      "共享路径不额外表示广播或同步。"
+    ],
+    "reject_if": "若每条控制路径还必须表达不同的中继或实际传输时序，共用无标识主干可能掩盖差异。",
+    "observed_variant": "Node manager 的下行灰线 S1 分至 Rollup、Referee，各方向均有分支标识。",
+    "can_change": [
+      "共享段长度、绕行方向和分支间距。",
+      "动作字样可移至明确的端点标注。"
+    ],
+    "substitution": {
+      "change": "用从同一发起端出发的两条独立箭替换共享段。",
+      "retained": "来源、各接收者与各自动作保持可辨。",
+      "loss": "多占跨边界走线空间，减少将共享段误读为同一消息的可能。"
+    },
+    "reading_cost": "节省起始走线，分支位置和标签归属须清楚。",
+    "layout_cost": null,
+    "evidence_ids": [
+      "E2",
+      "E3",
+      "E5",
+      "E7",
+      "E8"
+    ],
+    "status": "single_source",
+    "id": "S043-P3-IP2",
+    "track": "P3",
+    "paper": "S043",
+    "source": "deep/S043/P3/specular-cross-layer-interaction/interactions.json",
+    "scope": "图 6 的模块级交互。保留实线路径、两处共享段和边界穿越。排除区块小图内部线段。",
+    "evidence": [
+      {
+        "location": "第 11 页图 6，Node manager 右侧至 L1。原 PDF 6×。",
+        "source_type": "原图"
+      },
+      {
+        "location": "第 11 页图 6，L2 上部。原 PDF 6×。",
+        "source_type": "原图"
+      },
+      {
+        "location": "第 11 页图 6 图注。",
+        "source_type": "图注"
+      },
+      {
+        "location": "第 12 页 §5.1.3–5.1.4 明引图 6。",
+        "source_type": "正文"
+      },
+      {
+        "location": "第 12 页 §5.2 L1 bridge。",
+        "source_type": "正文"
+      }
+    ]
+  },
+  {
+    "name": "参与方总览与联合操作展开分幅",
+    "trigger": "参与方交接与联合操作内部计算各有独立的阅读粒度，展开对象可在总览定位。",
+    "must_preserve": "参与方职责、联合操作在交接中的位置及细图与该操作的对应。",
+    "reject_if": "内部步骤须逐项分配给不同主体时，若展开锚只落在一个主体附近且缺映射，会误导读者把所有步骤归给该主体。",
+    "observed_variant": "左框窄、右框宽，斜向引导线从一个服务器邻域张开至右框边缘。",
+    "can_change": "可以交换方向或作上下排，用短标签对准联合操作。",
+    "substitution": "把局部计算嵌入联合操作框，保留同一交互，但可用面积变小，且容易挤压两边的交接线。",
+    "reading_cost": null,
+    "layout_cost": "分幅增加过渡间距，换来内部展开所需横向空间。",
+    "evidence_ids": [
+      "R1",
+      "R2",
+      "F1",
+      "W1"
+    ],
+    "status": "single_source",
+    "id": "S045-P1-L1",
+    "track": "P1",
+    "paper": "S045",
+    "source": "deep/S045/P1/comet-overview-and-computation/layout.json",
+    "scope": "图 5 的协议总览、计算展开和缓存区。核对 PDF 第 4 页版面与原图，排除图注及同页图 6。",
+    "evidence": []
+  },
+  {
+    "name": "为局部状态回路保留邻接空间",
+    "trigger": "局部模块有独立状态依赖及回接，后续阶段仍需按正常主链定位。",
+    "must_preserve": "状态依赖的消费方、回接范围及主链继续方向。",
+    "reject_if": "若该状态由多个主要阶段共享，只贴其中一个阶段且未标其他依赖，会误读成局部私有状态。",
+    "observed_variant": "缓存位于 MHA 下方，图例位于相邻 FFN 下方。回接在 MHA 内终止，主链仍向 FFN。",
+    "can_change": "可将状态区移到上方，条件是与其他旁支仍可追踪。",
+    "substitution": "把缓存插入主链中但标明每条出入关系，技术端点仍可恢复，版面和视线需要绕行。",
+    "reading_cost": null,
+    "layout_cost": "主链上下需要纵向余量，长回接也可能占用图例空间。",
+    "evidence_ids": [
+      "R3",
+      "R4",
+      "R6",
+      "R7",
+      "F5",
+      "F6",
+      "W3"
+    ],
+    "status": "single_source",
+    "id": "S045-P1-L2",
+    "track": "P1",
+    "paper": "S045",
+    "source": "deep/S045/P1/comet-overview-and-computation/layout.json",
+    "scope": "图 5 的协议总览、计算展开和缓存区。核对 PDF 第 4 页版面与原图，排除图注及同页图 6。",
+    "evidence": []
+  },
+  {
+    "name": "共享对象形状并显式标注承担的角色",
+    "trigger": "同一种客户端可能属于不同的角色集合，角色而非单个成员是主要阅读对象。",
+    "must_preserve": [
+      "角色的共同实体类别。",
+      "各阶段职责可区分。",
+      "集合身份不能被简化为已知逐个对应。"
+    ],
+    "reject_if": "如果任务必须辨认具体成员是否在两轮重复或跨角色兼任，只标职能会隐去成员级对应。",
+    "observed_variant": "图 2 用蓝、橙手机表示上报者和解密者，图例直接说明。",
+    "can_change": [
+      "角色色、本体形状、角色短词。",
+      "集合大小不必由图元重复次数编码。"
+    ],
+    "substitution": "改成中性轮廓并用带 R/D 的局部标记和全称图例，类别与角色仍可追查，少了整排颜色聚合效果。",
+    "reading_cost": "角色词更抗去色，多个标签会增加局部宽度。",
+    "layout_cost": null,
+    "evidence_ids": [
+      "E1",
+      "E3",
+      "E4",
+      "E5"
+    ],
+    "status": "single_source",
+    "id": "S049-P4-GP1",
+    "track": "P4",
+    "paper": "S049",
+    "source": "deep/S049/P4/flamingo-participant-symbols/primitives.json",
+    "scope": "图 2 的协议参与者图元、角色标志以及跨轮复用的对象身份。",
+    "evidence": [
+      {
+        "location": "第 7 页图 2 图例与同幅 5× 放大。",
+        "source_type": "原图"
+      },
+      {
+        "location": "第 7 页图 2，两轮相同小面板及中间交接。",
+        "source_type": "原图"
+      },
+      {
+        "location": "第 7 页图 2 图注。",
+        "source_type": "图注"
+      },
+      {
+        "location": "第 6 页 §4 开头明引图 2，第 7–8 页 §§4.3–4.4。",
+        "source_type": "正文"
+      }
+    ]
+  },
+  {
+    "name": "在多个阶段复用同一已确认的协调者标识",
+    "trigger": "协调者的单实例身份由机制给定，各阶段需重复识别同一个主体。",
+    "must_preserve": [
+      "各阶段所描绘的是同一逻辑协调者。",
+      "重复画法只用于局部关联，不暗示多个服务器或执行次数。"
+    ],
+    "reject_if": "若不同阶段由不同服务器轮换，同一形状只能表现类别，无实例标签会误读为同一服务器。",
+    "observed_variant": "G1 在各步骤复用云形，Setup 叠加动作提示。实际判同依赖论文明确的单服务器架构。",
+    "can_change": [
+      "云可换成带名框。",
+      "Setup 动作符号可移入旁注。"
+    ],
+    "substitution": "每个局部写同一个明确服务器名或编号而不用云。事实等义，局部阅读多一个词。",
+    "reading_cost": "复用图元节省跨面板长线，但必须为图例或身份短签留空间。",
+    "layout_cost": null,
+    "evidence_ids": [
+      "E1",
+      "E2",
+      "E3",
+      "E4",
+      "E5"
+    ],
+    "status": "single_source",
+    "id": "S049-P4-GP2",
+    "track": "P4",
+    "paper": "S049",
+    "source": "deep/S049/P4/flamingo-participant-symbols/primitives.json",
+    "scope": "图 2 的协议参与者图元、角色标志以及跨轮复用的对象身份。",
+    "evidence": [
+      {
+        "location": "第 7 页图 2 图例与同幅 5× 放大。",
+        "source_type": "原图"
+      },
+      {
+        "location": "第 7 页图 2，从 Setup 到 Training Round T，5× 逐区核对。",
+        "source_type": "原图"
+      },
+      {
+        "location": "第 7 页图 2，两轮相同小面板及中间交接。",
+        "source_type": "原图"
+      },
+      {
+        "location": "第 7 页图 2 图注。",
+        "source_type": "图注"
+      },
+      {
+        "location": "第 6 页 §4 开头明引图 2，第 7–8 页 §§4.3–4.4。",
+        "source_type": "正文"
+      }
+    ]
+  },
+  {
+    "name": "复用交付类别的可辨识标签",
+    "trigger": "两幅工作视图共享一种交付物，技术身份核对以类别为主。",
+    "must_preserve": [
+      "跨视图交付类别可匹配。",
+      "不同交付类别彼此可区分。"
+    ],
+    "reject_if": "若读者需要跟踪某个具体版本或哪台主机的对象，复用交付类别名会掩盖实例差异。",
+    "observed_variant": "ASG 两侧用同一全称。Host Model 一侧单数另一侧复数，保留同一词根。",
+    "can_change": [
+      "可用短名与全文术语表。",
+      "可更换边框和底色，并补上集合短标。"
+    ],
+    "substitution": "改用共享的产物编号与重复短名称，类型仍可对应，但需要维护编号表。",
+    "reading_cost": "复用标签占用两个局部位置，减少跨面板长线负担。",
+    "layout_cost": null,
+    "evidence_ids": [
+      "E1",
+      "E2",
+      "E4",
+      "E6",
+      "E7"
+    ],
+    "status": "single_source",
+    "id": "U004-P4-GP1",
+    "track": "P4",
+    "paper": "U004",
+    "source": "deep/U004/P4/distdet-cross-panel-objects/primitives.json",
+    "scope": "图 2(a–b) 的 Host Model、ASG、Global Model 标签及客户端与服务端的局部对象线索。仅讨论防御性检测记录。",
+    "evidence": [
+      {
+        "location": "第 6 页图 2(a)，整页及原 PDF 5×。",
+        "source_type": "原图"
+      },
+      {
+        "location": "第 6 页图 2(b)，原 PDF 5× 对照同图上下标签。",
+        "source_type": "原图"
+      },
+      {
+        "location": "第 5 页 §3 正文首引图 2。",
+        "source_type": "正文"
+      },
+      {
+        "location": "第 5 页案例叙述，及第 7 页 §4.2.1。",
+        "source_type": "正文"
+      },
+      {
+        "location": "第 6 页图 2(a)，原 PDF 5× 查看 ASG Generation 与 Alarm Deduplication。",
+        "source_type": "原图"
+      }
+    ]
+  },
+  {
+    "name": "以范围限定区分本地与派生模型",
+    "trigger": "模型类别一致但生成者、覆盖范围和用途不同，读者必须分别辨认。",
+    "must_preserve": [
+      "本地学习模型与跨主机汇总模型的范围可辨。",
+      "两个模型角色可区分，仍保留相同对象类别。"
+    ],
+    "reject_if": "若确实展示同一模型对象的拷贝或镜像，增加不同范围限定会误导成两种派生实体。",
+    "observed_variant": "Local Host Model 与 Global Model 的矩形相近，用文字区分。",
+    "can_change": [
+      "可用角标、前缀或简短来源说明。",
+      "允许加小型类型图符，但不能替代范围词。"
+    ],
+    "substitution": "用同款模型图符并在框内分别写主机本地及集群汇总，语义保持，标签会变长。",
+    "reading_cost": "需要保留具体的限定词，过度缩写会失去对象区分。",
+    "layout_cost": null,
+    "evidence_ids": [
+      "E1",
+      "E2",
+      "E4",
+      "E5"
+    ],
+    "status": "single_source",
+    "id": "U004-P4-GP2",
+    "track": "P4",
+    "paper": "U004",
+    "source": "deep/U004/P4/distdet-cross-panel-objects/primitives.json",
+    "scope": "图 2(a–b) 的 Host Model、ASG、Global Model 标签及客户端与服务端的局部对象线索。仅讨论防御性检测记录。",
+    "evidence": [
+      {
+        "location": "第 6 页图 2(a)，整页及原 PDF 5×。",
+        "source_type": "原图"
+      },
+      {
+        "location": "第 6 页图 2(b)，原 PDF 5× 对照同图上下标签。",
+        "source_type": "原图"
+      },
+      {
+        "location": "第 5 页 §3 正文首引图 2。",
+        "source_type": "正文"
+      },
+      {
+        "location": "第 6 页 §4.1.1，紧邻图 2 的方法正文。",
+        "source_type": "正文"
+      }
+    ]
+  },
+  {
+    "name": "分开表达两级归并",
+    "trigger": "底层记录与事件采用不同归并条件，告警读者需知道受影响对象和归因对象各来自哪一层。",
+    "must_preserve": [
+      "记录成为事件的依据和事件成为告警的依据可辨。",
+      "告警中仍能追溯受影响对象和归因对象。"
+    ],
+    "reject_if": "系统直接对每条观测出告警且无事件聚合时，单列一级事件会误导读者以为存在事件层。",
+    "observed_variant": "原图用可疑变化表、前缀组和责任 AS 说明串起三类对象，时间条件由 E7 补足。",
+    "can_change": [
+      "各角色的局部载体。",
+      "分组示例的条数。",
+      "完整判定细节的正文位置。"
+    ],
+    "substitution": "用带输入与结果栏的两级归并摘要替代实例链，保留两种归并键及告警字段，读者少了实例追踪。",
+    "reading_cost": "增加少量中间对象描述，可减少把两个归并条件混为一项的风险。",
+    "layout_cost": null,
+    "evidence_ids": [
+      "E1",
+      "E2",
+      "E3",
+      "E5",
+      "E6",
+      "E7"
+    ],
+    "status": "single_source",
+    "id": "U010-P2-MP1",
+    "track": "P2",
+    "paper": "U010",
+    "source": "deep/U010/P2/routing-anomaly-detector/modules.json",
+    "scope": "Anomaly Detector 外框内的三个步骤及其输入、输出边界。Routing Monitor 和 BEAM Engine 仅作为输入上下文。",
+    "evidence": [
+      {
+        "location": "第 9 页图 4，检测器外框及左右边界。整页与原 PDF 6× 裁图核对。",
+        "source_type": "原图"
+      },
+      {
+        "location": "第 9 页图 4，检测器左部表格和中部两组。放大核对表格重复符号和同图两组。",
+        "source_type": "原图"
+      },
+      {
+        "location": "第 9 页图 4，中部灰括号至右部虚框。放大核对高位蓝组、低位黄组及末端彩色前缀。",
+        "source_type": "原图"
+      },
+      {
+        "location": "第 8 页 §4 系统总述，图 4 首引。",
+        "source_type": "正文"
+      },
+      {
+        "location": "第 9 页 §4.3 Detecting Suspicious Route Changes 与 Identifying Anomalous Prefixes。",
+        "source_type": "正文"
+      },
+      {
+        "location": "第 9 页 §4.3 Locating Responsible ASes，跨两栏。",
+        "source_type": "正文"
+      }
+    ]
+  },
+  {
+    "name": "给聚合成员保留可核对的例子",
+    "trigger": "多个观测可以共享同一个用于聚合的字段，读者需追踪一个样例记录的成员关系。",
+    "must_preserve": [
+      "可区分记录、聚合字段和事件。",
+      "能在代表样例中辨认记录与事件的归属。"
+    ],
+    "reject_if": "如果事件归属不能用单字段判定，且读者必须知道归属依据，只重用单字段会把其他条件误读为无关。",
+    "observed_variant": "表格中蓝黄条目各重复，前缀组分别列出两条与三条 route change 样例。E3 的告警只显示结果字段。",
+    "can_change": [
+      "记录列表可换成具名小表。",
+      "可改用符号、短标签或颜色辅助重认。"
+    ],
+    "substitution": "用两列小表列出事件键与代表成员，技术归属仍可恢复，但会减少源记录完整字段上下文。",
+    "reading_cost": "多占一个局部样例区，读者可更直接地核对聚合成员。",
+    "layout_cost": null,
+    "evidence_ids": [
+      "E2",
+      "E3",
+      "E6",
+      "E7"
+    ],
+    "status": "single_source",
+    "id": "U010-P2-MP2",
+    "track": "P2",
+    "paper": "U010",
+    "source": "deep/U010/P2/routing-anomaly-detector/modules.json",
+    "scope": "Anomaly Detector 外框内的三个步骤及其输入、输出边界。Routing Monitor 和 BEAM Engine 仅作为输入上下文。",
+    "evidence": [
+      {
+        "location": "第 9 页图 4，检测器左部表格和中部两组。放大核对表格重复符号和同图两组。",
+        "source_type": "原图"
+      },
+      {
+        "location": "第 9 页图 4，中部灰括号至右部虚框。放大核对高位蓝组、低位黄组及末端彩色前缀。",
+        "source_type": "原图"
+      },
+      {
+        "location": "第 9 页 §4.3 Detecting Suspicious Route Changes 与 Identifying Anomalous Prefixes。",
+        "source_type": "正文"
+      },
+      {
+        "location": "第 9 页 §4.3 Locating Responsible ASes，跨两栏。",
+        "source_type": "正文"
+      }
+    ]
+  },
+  {
+    "name": "把策略构建与执行分成独立阶段",
+    "trigger": "准备阶段依赖分析输入，运行阶段依赖固定策略与实时状态；读者需区分执行时机。",
+    "must_preserve": "离线与在线职责、阶段间的策略依赖。",
+    "reject_if": "若策略在每次在线请求中都必须重新计算且是主链一部分，独立的离线框会暗示提前完成。",
+    "observed_variant": "两幅上下同宽，策略文档在在线面板，未在间隙中画传送线。",
+    "can_change": "可左右排或增加简短跨区交接提示。",
+    "substitution": "用同一外框连成一条流并标清在线分界，技术顺序仍可恢复，执行区和准备区的各自环境可能不易区分。",
+    "reading_cost": null,
+    "layout_cost": "分面重复底层环境名，占用额外画幅。",
+    "evidence_ids": [
+      "R1",
+      "R4",
+      "R5",
+      "R7",
+      "R8",
+      "F3",
+      "W1"
+    ],
+    "status": "single_source",
+    "id": "U013-P1-L1",
+    "track": "P1",
+    "paper": "U013",
+    "source": "deep/U013/P1/pumm-offline-online-panels/layout.json",
+    "scope": "图 2 的离线分析与在线执行两幅，排除图注与同页图 3。仅分析防御性内存管理的空间关系。",
+    "evidence": []
+  },
+  {
+    "name": "在执行侧为策略与运行状态保留不同的接口位置",
+    "trigger": "两类依赖都需要出现在总览中，读者需区分配置输入与随运行变化的状态。",
+    "must_preserve": "策略消费方、状态由哪个运行组件维护。",
+    "reject_if": "若同一对象既承载动态策略又承载当前状态而无技术区分，拆成两个独立区域会误导。",
+    "observed_variant": "policy 置于右上，quarantine 置于右下，各在 R7 右边不同高度。程序的调用使用另一侧空间。",
+    "can_change": "可改变入口所在侧、上下位置或对齐。",
+    "substitution": "将两对象分开放到面板不同边缘，再用具名引线接运行组件，信息不丢失，接线更长。",
+    "reading_cost": null,
+    "layout_cost": "需在消费方周围给策略、状态及程序调用各留位置。",
+    "evidence_ids": [
+      "R6",
+      "R7",
+      "R8",
+      "F4",
+      "F5",
+      "F7",
+      "W2",
+      "W3"
+    ],
+    "status": "single_source",
+    "id": "U013-P1-L2",
+    "track": "P1",
+    "paper": "U013",
+    "source": "deep/U013/P1/pumm-offline-online-panels/layout.json",
+    "scope": "图 2 的离线分析与在线执行两幅，排除图注与同页图 3。仅分析防御性内存管理的空间关系。",
+    "evidence": []
+  },
+  {
+    "name": "共用硬件边界保留独立防御职责",
+    "trigger": "两项职责有不同产出，读者需要认清分工，同时知道它们共享被观测组件。",
+    "must_preserve": [
+      "可信程序执行由一项职责保障。",
+      "独立审计日志由另一项职责提供。",
+      "二者共同属于监测总成。"
+    ],
+    "reject_if": "若两项职责通过需显式核验的事件依赖交接，只列两个标签会让读者漏掉关键使能关系。",
+    "observed_variant": "Active RoT 与 CFA 各有一个标签框，运行信号落在外框。",
+    "can_change": [
+      "子角色可画成具名行或小框。",
+      "交互细节是否展开取决于阅读任务。"
+    ],
+    "substitution": "采用一个责任表，列保护动作与结果。能够辨认分工，但弱化与外侧输入的连贯读取。",
+    "reading_cost": "压缩到名字节省空间，读者需要正文了解动作和调用关系。",
+    "layout_cost": null,
+    "evidence_ids": [
+      "E1",
+      "E2",
+      "E3",
+      "E5",
+      "E6"
+    ],
+    "status": "single_source",
+    "id": "U017-P2-MP1",
+    "track": "P2",
+    "paper": "U017",
+    "source": "deep/U017/P2/acfa-hardware-and-memory/modules.json",
+    "scope": "图 3 的 ACFA 硬件框及其通向 MCU、DMEM 与 PMEM 的局部职责证据。仅讨论审计防御架构。",
+    "evidence": [
+      {
+        "location": "第 7 页图 3 中下部。整页与原 PDF 5× 核查。",
+        "source_type": "原图"
+      },
+      {
+        "location": "第 7 页图 3 外框左右。5× 核查 MCU 带标注路径及两条内存括线。",
+        "source_type": "原图"
+      },
+      {
+        "location": "第 7 页图 3 右侧。5× 核对 DMEM、PMEM 两种嵌套。",
+        "source_type": "原图"
+      },
+      {
+        "location": "第 7 页 §4.2 首引图 3 及表 1，并续至第 8 页。",
+        "source_type": "正文"
+      },
+      {
+        "location": "第 6 页 §3 与第 8 页 §4.2。",
+        "source_type": "正文"
+      }
+    ]
+  },
+  {
+    "name": "用局部包含表达嵌套审计范围",
+    "trigger": "读者需辨清被测范围及其容器，不能把程序区、可信代码与日志分成同类对象。",
+    "must_preserve": [
+      "被审计范围属于应用代码区。",
+      "可信代码与被审计范围的角色可辨。",
+      "日志及元数据的所在内存域可辨。"
+    ],
+    "reject_if": "若范围可跨多个不同的容器，单一嵌套会把多属关系误读成完全归属。",
+    "observed_variant": "PMEM 内 S 包 AER，TCB 在同一级另画。DMEM 的 METADATA 与 CF-Log 以并列区域呈现。",
+    "can_change": [
+      "可用层次树或带所属列的表。",
+      "块高和灰度不编码真实地址区间。"
+    ],
+    "substitution": "在简短表格中列每个对象的内存域与父区，仍保留成员关系，代价是由读区域改为查列。",
+    "reading_cost": "嵌套增加局部边界，较小子区需留可读标签。",
+    "layout_cost": null,
+    "evidence_ids": [
+      "E2",
+      "E3",
+      "E5",
+      "E6"
+    ],
+    "status": "single_source",
+    "id": "U017-P2-MP2",
+    "track": "P2",
+    "paper": "U017",
+    "source": "deep/U017/P2/acfa-hardware-and-memory/modules.json",
+    "scope": "图 3 的 ACFA 硬件框及其通向 MCU、DMEM 与 PMEM 的局部职责证据。仅讨论审计防御架构。",
+    "evidence": [
+      {
+        "location": "第 7 页图 3 外框左右。5× 核查 MCU 带标注路径及两条内存括线。",
+        "source_type": "原图"
+      },
+      {
+        "location": "第 7 页图 3 右侧。5× 核对 DMEM、PMEM 两种嵌套。",
+        "source_type": "原图"
+      },
+      {
+        "location": "第 7 页 §4.2 首引图 3 及表 1，并续至第 8 页。",
+        "source_type": "正文"
+      },
+      {
+        "location": "第 6 页 §3 与第 8 页 §4.2。",
+        "source_type": "正文"
+      }
+    ]
+  },
+  {
+    "name": "让信任类别对跨层组件保持稳定",
+    "trigger": "图面多个层级各有技术角色，信任或保护属性须跨层比较，且现有容器和标签已标层次。",
+    "must_preserve": [
+      "可将受保护组件与不受信组件区分。",
+      "系统层与信任属性是独立的信息。"
+    ],
+    "reject_if": "若角色需要读出多级信任权限而原标记只区分两类，复用同一标记会误导读者把不同权限视作同级。",
+    "observed_variant": "不同层里的红绿组件遵守同一图注。浅红、浅绿及灰底明度接近时，依旧可见文字和轮廓。",
+    "can_change": [
+      "色相与明度。",
+      "图例、标签、描边或纹理的冗余组合。"
+    ],
+    "substitution": "以带明暗差的纹理或轮廓配合类别短标签替换原色，保持类别可读，纹理可能与文字产生干扰。",
+    "reading_cost": "跨层复用减少重新匹配图例，低色相差的输出仍需可靠辅码。",
+    "layout_cost": null,
+    "evidence_ids": [
+      "E1",
+      "E2",
+      "E3",
+      "E4",
+      "E7"
+    ],
+    "status": "single_source",
+    "id": "U023-P5-VP1",
+    "track": "P5",
+    "paper": "U023",
+    "source": "deep/U023/P5/harness-visual-hierarchy/visual.json",
+    "scope": "第 7 页左栏单栏图 3。右栏图 4 独立排版。局部视觉对照只使用图 3 的可见渲染。",
+    "evidence": [
+      {
+        "location": "第 7 页图 3，左栏全图与 6× 原 PDF 裁图。",
+        "source_type": "原图"
+      },
+      {
+        "location": "第 7 页图 3 图注。",
+        "source_type": "图注"
+      },
+      {
+        "location": "第 6 页 §4，图 3 首引；第 7 页 §4。",
+        "source_type": "正文"
+      },
+      {
+        "location": "第 7 页图 3，6× 可见 RGB 取样，坐标相对于 1479×883 裁片左上角。",
+        "source_type": "测量"
+      },
+      {
+        "location": "第 7 页图 3，下部 Binder Protection 与 HMI 路线。6× 原 PDF 裁图。",
+        "source_type": "原图"
+      }
+    ]
+  },
+  {
+    "name": "在同一类别内用明度与文字区分父区与职责",
+    "trigger": "父区与内部职责共享类别属性，图中已有嵌套关系，同时需让读者快速定位各职责。",
+    "must_preserve": [
+      "父区含哪些职责。",
+      "职责在同一级出现且共享类别。",
+      "类别属性不因局部视觉权重而改变。"
+    ],
+    "reject_if": "同级职责本身属于不同信任域时，共用一套低差异填充会将不同类别误读为同组。",
+    "observed_variant": "原图 Lowvisor 浅绿背景、深绿圆角职责框，职责中白字与章节号配合。",
+    "can_change": [
+      "色系与具体明度差。",
+      "标题层级可改用字重，子框边界可更换。"
+    ],
+    "substitution": "对父底与子框改用中性明暗或软边界，并另加共同类别标识。保留归属与层级，适配灰度，但类别线索分成两处。",
+    "reading_cost": "深底反白必须随背景调整。不同字长可能改变行数，不能用本图档位当通用阈值。",
+    "layout_cost": null,
+    "evidence_ids": [
+      "E1",
+      "E2",
+      "E3",
+      "E4",
+      "E5"
+    ],
+    "status": "single_source",
+    "id": "U023-P5-VP2",
+    "track": "P5",
+    "paper": "U023",
+    "source": "deep/U023/P5/harness-visual-hierarchy/visual.json",
+    "scope": "第 7 页左栏单栏图 3。右栏图 4 独立排版。局部视觉对照只使用图 3 的可见渲染。",
+    "evidence": [
+      {
+        "location": "第 7 页图 3，左栏全图与 6× 原 PDF 裁图。",
+        "source_type": "原图"
+      },
+      {
+        "location": "第 7 页图 3 图注。",
+        "source_type": "图注"
+      },
+      {
+        "location": "第 6 页 §4，图 3 首引；第 7 页 §4。",
+        "source_type": "正文"
+      },
+      {
+        "location": "第 7 页图 3，6× 可见 RGB 取样，坐标相对于 1479×883 裁片左上角。",
+        "source_type": "测量"
+      },
+      {
+        "location": "第 7 页图 3，下部绿色带与图底。6× 原 PDF 裁图。",
+        "source_type": "原图"
+      }
+    ]
+  },
+  {
+    "name": "在查询之后单列缺失处理",
+    "trigger": "基本查询总要执行，后续供给仅随查询结果触发，读图者应知道哪一步插入额外处理。",
+    "must_preserve": [
+      "查询和缺失处理相区别。",
+      "缺失通知与实际供给由相应组件承担。"
+    ],
+    "reject_if": "若不同类型的部分命中会调用不同后端，合用一条缺失通知会掩盖关键分支。",
+    "observed_variant": "P4 指缓存，P5 下落后端并标 miss，P6 从自定义分配器所在条指向缓存。",
+    "can_change": [
+      "可用独立判定结点或在通知路径直接标条件。",
+      "可在需要时增加命中回传。"
+    ],
+    "substitution": {
+      "change": "把 miss 标签换成明确的局部判定结点，保留两接收端。",
+      "retained": "查询与缺失时进入后端仍可分别辨认。",
+      "loss": "增加一个可见节点，要防止读者误以为实际有独立执行组件。"
+    },
+    "reading_cost": "额外一支箭占用前端附近位置，但能明确后端并非每次查询都经过。",
+    "layout_cost": null,
+    "evidence_ids": [
+      "E2",
+      "E4",
+      "E5",
+      "E6"
+    ],
+    "status": "single_source",
+    "id": "U024-P3-IP1",
+    "track": "P3",
+    "paper": "U024",
+    "source": "deep/U024/P3/safefetch-cache-interaction/interactions.json",
+    "scope": "图 3 的防御性架构接口、缓存条件支路和与正文对应的生命周期。",
+    "evidence": [
+      {
+        "location": "第 4 页图 3 中部与下部，5×。",
+        "source_type": "原图"
+      },
+      {
+        "location": "第 4 页 §4 首引图 3；第 5 页前端说明。",
+        "source_type": "正文"
+      },
+      {
+        "location": "第 6 页 §6.2 Query Resolution。",
+        "source_type": "正文"
+      },
+      {
+        "location": "第 6–7 页后端与自定义分配器设计。",
+        "source_type": "正文"
+      }
+    ]
+  },
+  {
+    "name": "跨边界分别交代请求与稳定结果",
+    "trigger": "一方发请求，另一方返回不同状态的对象，接口的方向及语义差异对理解有用。",
+    "must_preserve": [
+      "请求的对象和方向。",
+      "返回结果的对象和方向。"
+    ],
+    "reject_if": "若只能确认双向可通信，尚无请求结果含义，分别命名会引入不实的交接内容。",
+    "observed_variant": "search range 与 sanitized range 穿越外框的两个位置，标签分别贴着相反方向箭。",
+    "can_change": [
+      "可换成具方向及载荷的接口行表。",
+      "平行距离和具体穿越位置可随排版调节。"
+    ],
+    "substitution": {
+      "change": "用一个边界接口旁的两行请求和返回说明替代两条长箭。",
+      "retained": "两方向及处理前后范围仍可核对。",
+      "loss": "省走线后，读者需读接口表获取方向。"
+    },
+    "reading_cost": "两条跨边界线需各自带标签，可能增加容器上缘密度。",
+    "layout_cost": null,
+    "evidence_ids": [
+      "E1",
+      "E2",
+      "E4",
+      "E5"
+    ],
+    "status": "single_source",
+    "id": "U024-P3-IP2",
+    "track": "P3",
+    "paper": "U024",
+    "source": "deep/U024/P3/safefetch-cache-interaction/interactions.json",
+    "scope": "图 3 的防御性架构接口、缓存条件支路和与正文对应的生命周期。",
+    "evidence": [
+      {
+        "location": "第 4 页图 3 上半，整页及原 PDF 5× 核对端点。",
+        "source_type": "原图"
+      },
+      {
+        "location": "第 4 页图 3 中部与下部，5×。",
+        "source_type": "原图"
+      },
+      {
+        "location": "第 4 页 §4 首引图 3；第 5 页前端说明。",
+        "source_type": "正文"
+      },
+      {
+        "location": "第 6 页 §6.2 Query Resolution。",
+        "source_type": "正文"
+      }
+    ]
+  },
+  {
+    "name": "在共同职责下呈现兼容分支",
+    "trigger": "替代实现由平台能力决定，读者须知道各自采用什么方式以及共同给下游提供什么信息。",
+    "must_preserve": [
+      "共同职责及对下游的信息承诺。",
+      "选择条件与替代实现的对应。"
+    ],
+    "reject_if": "如果不同平台实现向下游提供不同含义的结果，共用输出说明会掩盖差异。",
+    "observed_variant": "Pointer Tagging 下以 TBI/LAM 对 explicit tagging、Legacy 对 implicit tagging。共同用途由 E5 和 E7 补足。",
+    "can_change": [
+      "可用两列表或两块局部实例。",
+      "平台缩写可换成能力名称。"
+    ],
+    "substitution": "用能力、实现和共用结果三栏的对照表，完整保留分支对应，却牺牲指针画法的直观区别。",
+    "reading_cost": "枝数变多时栏目变密，需要重复解释共同输出时可改用总注。",
+    "layout_cost": null,
+    "evidence_ids": [
+      "E1",
+      "E3",
+      "E5",
+      "E6",
+      "E7"
+    ],
+    "status": "single_source",
+    "id": "U027-P2-MP1",
+    "track": "P2",
+    "paper": "U027",
+    "source": "deep/U027/P2/rsan-pointer-tagging/modules.json",
+    "scope": "第 4 页图 1 的 Pointer Tagging 组件及两分支。相邻分配器与 Checks 仅用于核对职责边界。",
+    "evidence": [
+      {
+        "location": "第 4 页图 1 右下。核对整页、5× 原 PDF 局部及同框两列。",
+        "source_type": "原图"
+      },
+      {
+        "location": "第 4 页图 1 右上与左下对照。",
+        "source_type": "原图"
+      },
+      {
+        "location": "第 3 页 §3 首引图 1，第 4 页 §3。",
+        "source_type": "正文"
+      },
+      {
+        "location": "第 5–6 页 §4.2 Explicit tagging 与 Implicit tagging。",
+        "source_type": "正文"
+      },
+      {
+        "location": "第 4 页 §3 Workflow 与同页图 2 的范围定位。",
+        "source_type": "正文"
+      }
+    ]
+  },
+  {
+    "name": "按比较任务展开分支到编码来源",
+    "trigger": "读者需比较兼容方式，技术差异在类别信息由指针中的显式标记承载还是由地址范围承载。",
+    "must_preserve": [
+      "每支的类别信息来源可恢复。",
+      "关键平台条件可读。"
+    ],
+    "reject_if": "如果阅读任务是验证布局与取值规则，仅有代表性指针会让读者误认为已展示编码实现。",
+    "observed_variant": "E2 左支将标记画成外附对象，右支保留带色指针。E6 解释实际两种来源。",
+    "can_change": [
+      "可用文字短语替换挂签和着色。",
+      "只列必要的平台条件。"
+    ],
+    "substitution": "将两支图符统一为普通指针，并加各自的编码来源短语。技术区别保留，少了一眼对照的提示。",
+    "reading_cost": "增加短语占少量局部空间，能减少读者猜测紫色和 M 的含义。",
+    "layout_cost": null,
+    "evidence_ids": [
+      "E1",
+      "E2",
+      "E5",
+      "E6"
+    ],
+    "status": "single_source",
+    "id": "U027-P2-MP2",
+    "track": "P2",
+    "paper": "U027",
+    "source": "deep/U027/P2/rsan-pointer-tagging/modules.json",
+    "scope": "第 4 页图 1 的 Pointer Tagging 组件及两分支。相邻分配器与 Checks 仅用于核对职责边界。",
+    "evidence": [
+      {
+        "location": "第 4 页图 1 右下。核对整页、5× 原 PDF 局部及同框两列。",
+        "source_type": "原图"
+      },
+      {
+        "location": "第 4 页图 1 右下两列与左上 Source code 中的 pointers 图符。",
+        "source_type": "原图"
+      },
+      {
+        "location": "第 3 页 §3 首引图 1，第 4 页 §3。",
+        "source_type": "正文"
+      },
+      {
+        "location": "第 5–6 页 §4.2 Explicit tagging 与 Implicit tagging。",
+        "source_type": "正文"
+      }
+    ]
+  },
+  {
+    "name": "保留可比较骨架，把状态差异留给局部编码",
+    "trigger": "有可重复辨认的局部结构，读者需要比较变化后的状态，位置或节点数可能随处理改变。",
+    "must_preserve": [
+      "读者可在相似结构中定位当前状态。",
+      "影子替代与正常状态可区分。",
+      "整体进程与组件身份是不同信息。"
+    ],
+    "reject_if": "若过渡前后没有可确认的同类局部且要求精确追踪对象，仅复用骨架会让读者误判两个对象相同。",
+    "observed_variant": "分区图骨架在多阶段复现，红虚线、黑实边及绿填充各有独立图例。",
+    "can_change": [
+      "可换用黑白纹理、实虚边或文字短标。",
+      "不规定整张图的节点必须一一固定。"
+    ],
+    "substitution": "用浅灰纹理和明确受损、替代短签替换红绿类别色。保留技术区别，但标签更密。",
+    "reading_cost": "重复骨架占版面，差异较小时可减少无关局部。",
+    "layout_cost": null,
+    "evidence_ids": [
+      "E1",
+      "E2",
+      "E3",
+      "E4",
+      "E5"
+    ],
+    "status": "single_source",
+    "id": "U030-P5-VP1",
+    "track": "P5",
+    "paper": "U030",
+    "source": "deep/U030/P5/gecko-recovery-states/visual.json",
+    "scope": "第 6 页通栏图 2，含四个工作流面板和共用图例。分析状态强调、视觉对照与局部净空。",
+    "evidence": [
+      {
+        "location": "第 6 页图 2 全幅，原 PDF 5× 核对面板与分区骨架。",
+        "source_type": "原图"
+      },
+      {
+        "location": "第 6 页图 2 底部共用图例。",
+        "source_type": "原图"
+      },
+      {
+        "location": "第 6 页 §4 High-Level Workflow 首引图 2，续第 7 页。",
+        "source_type": "正文"
+      },
+      {
+        "location": "第 8–9 页 §4.3–4.4。",
+        "source_type": "正文"
+      },
+      {
+        "location": "第 6 页图 2，归因右半、隔离前后及恢复前后。5× 对照。",
+        "source_type": "原图"
+      }
+    ]
+  },
+  {
+    "name": "为共用强调色配置独立类别标记",
+    "trigger": "多种对象都应引起注意，读者必须区分局部事件、输入图元与受影响范围。",
+    "must_preserve": [
+      "检测点、输入和受损范围有各自含义。",
+      "共用视觉权重不改变对象归类。"
+    ],
+    "reject_if": "若其中某个标记代表正常、低优先级对象，共用高对比强调可能误导读者把它归入风险提示。",
+    "observed_variant": "原图红色头像、三角和红色虚线椭圆分别承担三类标示。",
+    "can_change": [
+      "可以更换形状与颜色。",
+      "可将小标记替换为可读短词。"
+    ],
+    "substitution": "统一改成黑白，用三角、输入标签、虚线椭圆承担对象区分，在同一视觉层强调。语义不变，但无法仅凭颜色追踪风险标记。",
+    "reading_cost": "共同色需要避免淹没差异，形状区分在高密度图仍需图例。",
+    "layout_cost": null,
+    "evidence_ids": [
+      "E2",
+      "E5",
+      "E6"
+    ],
+    "status": "single_source",
+    "id": "U030-P5-VP2",
+    "track": "P5",
+    "paper": "U030",
+    "source": "deep/U030/P5/gecko-recovery-states/visual.json",
+    "scope": "第 6 页通栏图 2，含四个工作流面板和共用图例。分析状态强调、视觉对照与局部净空。",
+    "evidence": [
+      {
+        "location": "第 6 页图 2 底部共用图例。",
+        "source_type": "原图"
+      },
+      {
+        "location": "第 6 页图 2，归因右半、隔离前后及恢复前后。5× 对照。",
+        "source_type": "原图"
+      },
+      {
+        "location": "第 6 页图 2，隔离面板右半与恢复面板右半。原 PDF 5×。",
+        "source_type": "原图"
+      }
+    ]
+  },
+  {
+    "name": "把中介接入和内部步骤区分开",
+    "trigger": "接入允许不同类别的交换，内部处理则需跟踪动作先后。",
+    "must_preserve": [
+      "读者可区分接入角色和内部处理时序。"
+    ],
+    "reject_if": "若外部传输先后和载荷必须对照，单独无尖连线不足以交代。",
+    "observed_variant": "P1、P2 无箭，P6–P8 有独立方向。",
+    "can_change": [
+      "可换双向箭或文字标识外部接入。"
+    ],
+    "substitution": {
+      "change": "将两个已有的外侧接入换成双头箭，内部路径保持原样。",
+      "retained": "可理解接入能力及不同的内部次序。",
+      "loss": "箭头更醒目，可能被当作两个明确协议消息。"
+    },
+    "reading_cost": "节省外侧标签，读者需读正文恢复具体载荷。",
+    "layout_cost": null,
+    "evidence_ids": [
+      "E1",
+      "E2",
+      "E4",
+      "E5"
+    ],
+    "status": "single_source",
+    "id": "U035-P3-IP1",
+    "track": "P3",
+    "paper": "U035",
+    "source": "deep/U035/P3/iotmediator-access-and-response/interactions.json",
+    "scope": "图 3 的模块级接入和处理路径。平台叠框按最前面板的可见边界计。",
+    "evidence": [
+      {
+        "location": "第 5 页图 3 左右外侧与底部， 5× PDF 局部核对。",
+        "source_type": "原图"
+      },
+      {
+        "location": "第 5 页图 3 中部。",
+        "source_type": "原图"
+      },
+      {
+        "location": "第 4 页 §3.2 首引图 3，续第 5 页。",
+        "source_type": "正文"
+      },
+      {
+        "location": "第 5 页 §3.2 末段与 §§4–5。",
+        "source_type": "正文"
+      }
+    ]
+  },
+  {
+    "name": "在阶段箭外保留关键使能条件",
+    "trigger": "总览归纳阶段关系，技术上存在外部选择或批准。",
+    "must_preserve": [
+      "候选方案与被选方案的区别。",
+      "执行由确认条件触发。"
+    ],
+    "reject_if": "如果批准者、拒绝路径和审计证据均是核心，只在阶段箭旁备注会掩盖分工。",
+    "observed_variant": "P8 由选项生成直接朝执行，E5 明示中间须经用户选择。",
+    "can_change": [
+      "可给箭加条件、加入确认节点。"
+    ],
+    "substitution": {
+      "change": "在现有 P8 上加‘经用户选择’条件。",
+      "retained": "保留阶段次序和确认者职责。",
+      "loss": "需要局部标签空间，但仍看不见用户输入路径。"
+    },
+    "reading_cost": "条件旁注增加密度，能防止把建议自动等同执行。",
+    "layout_cost": null,
+    "evidence_ids": [
+      "E2",
+      "E5"
+    ],
+    "status": "single_source",
+    "id": "U035-P3-IP2",
+    "track": "P3",
+    "paper": "U035",
+    "source": "deep/U035/P3/iotmediator-access-and-response/interactions.json",
+    "scope": "图 3 的模块级接入和处理路径。平台叠框按最前面板的可见边界计。",
+    "evidence": [
+      {
+        "location": "第 5 页图 3 中部。",
+        "source_type": "原图"
+      },
+      {
+        "location": "第 5 页 §3.2 末段与 §§4–5。",
+        "source_type": "正文"
+      }
+    ]
+  },
+  {
+    "name": "共享输入后的替代方案按阶段对齐",
+    "trigger": "替代方案可使用同一输入和阶段骨架，每一方案的中间产物与输出必须保持独立。",
+    "must_preserve": "共同输入、替代关系及方案自己的结果。",
+    "reject_if": "后一路实际消费前一路产物时，沿两条平行独立支路画会被误读为两种替代方案。",
+    "observed_variant": "输入在左，边中心与节点中心两行逐段对齐，右侧各有认证结果。",
+    "can_change": "可旋转总体方向或用分面标题替代行名。",
+    "substitution": "让各方案占独立面板并重复输入。信息可恢复，但版面更宽且对应阶段需重新匹配。",
+    "reading_cost": null,
+    "layout_cost": "对齐会给短阶段保留额外空间，长组件可能需要跨区。",
+    "evidence_ids": [
+      "R2",
+      "R3",
+      "R4",
+      "R7",
+      "R8",
+      "F1",
+      "W1"
+    ],
+    "status": "single_source",
+    "id": "U036-P1-L1",
+    "track": "P1",
+    "paper": "U036",
+    "source": "deep/U036/P1/agnncert-parallel-comparison/layout.json",
+    "scope": "图 1 的输入、两条划分方案、共用分类器表示与认证结果。排除图注、正文及页边距。",
+    "evidence": []
+  },
+  {
+    "name": "共用处理表示处保留各路对应",
+    "trigger": "公共操作可在总览中只命名一次，进入它的各批产物及离开后的结果仍分别属于原方案。",
+    "must_preserve": "同一处理方法与各路输入输出的一一归属。",
+    "reject_if": "如果处理真的聚合多方案的输入并共同产出，原分开的进出位置会暗示错误的独立性。",
+    "observed_variant": "分类器用单一竖条，两个高度各有进出箭和票列。共享认证公式处继续保留两个结果。",
+    "can_change": "可增加端点标签或改用统一标题下的多个执行实例。",
+    "substitution": "把分类器画成两个等名小框，仍显示同一方法和独立批次，但重复占用面积。",
+    "reading_cost": null,
+    "layout_cost": "共享框须给各路各留进出空间，路径拥挤时不宜无标签地合接。",
+    "evidence_ids": [
+      "R5",
+      "R6",
+      "R7",
+      "F2",
+      "F3",
+      "F4",
+      "F5",
+      "W2"
+    ],
+    "status": "single_source",
+    "id": "U036-P1-L2",
+    "track": "P1",
+    "paper": "U036",
+    "source": "deep/U036/P1/agnncert-parallel-comparison/layout.json",
+    "scope": "图 1 的输入、两条划分方案、共用分类器表示与认证结果。排除图注、正文及页边距。",
+    "evidence": []
+  },
+  {
+    "name": "以稳定对象标识区分基准和查询位置",
+    "trigger": "查找结构在两处承担不同的阅读任务，关键差异是访问位置。读者须保持对象同一性。",
+    "must_preserve": [
+      "初始化和查找使用同一向量。",
+      "构造基准与查询位置的意义可区分。"
+    ],
+    "reject_if": "若实际是从原对象派生出一份不同的查找表，仅复用单一标识会把两个状态或实例混同。",
+    "observed_variant": "顶底使用同一个共享向量标签，绿色基准在两处保留，底部增加带 ε+d 的位置。",
+    "can_change": [
+      "标记色、轮廓和视例中的格数。",
+      "可用两种纹理或字标替换色。"
+    ],
+    "substitution": "同一向量只画一次并用先后两条带标签的指针标基准和查询。对象仍唯一，代价是两时点的阅读顺序须另加明确标记。",
+    "reading_cost": "重复对象占用空间，但可少做跨区回溯。颜色不能替代索引名。",
+    "layout_cost": null,
+    "evidence_ids": [
+      "E1",
+      "E2",
+      "E4",
+      "E5",
+      "E6"
+    ],
+    "status": "single_source",
+    "id": "U039-P4-GP1",
+    "track": "P4",
+    "paper": "U039",
+    "source": "deep/U039/P4/shared-lookup-vector-symbols/primitives.json",
+    "scope": "图 2 的查找向量、输入位串、主体复现及输出记号。仅分析图元和局部身份标记。",
+    "evidence": [
+      {
+        "location": "第 6 页图 2 顶部和底部。整页及原 PDF 5× 局部对照。",
+        "source_type": "原图"
+      },
+      {
+        "location": "第 6 页图 2 中部。原 PDF 5× 核查输入、头像、份额及阶段字样。",
+        "source_type": "原图"
+      },
+      {
+        "location": "第 6 页 §3 及 §3.1。",
+        "source_type": "正文"
+      },
+      {
+        "location": "第 8 页 §3.2 Two-round equality testing 首引图 2，第 8–9 页。",
+        "source_type": "正文"
+      },
+      {
+        "location": "第 6 页图 2，按原图自左向右抄读并复算。",
+        "source_type": "原图"
+      }
+    ]
+  },
+  {
+    "name": "让参与者身份跨局部结果延续",
+    "trigger": "多人协作且各人输入和后续份额均需判归，方法已明确保持两方的角色对应。",
+    "must_preserve": [
+      "读者能对应同一方的输入和后续份额。",
+      "不同参与者之间的角色归属可区分。"
+    ],
+    "reject_if": "后续份额经角色转移而改由另一主体保管时，按输入角色重复图元会暗示旧归属。",
+    "observed_variant": "两种头像各出现于一条输入和一项 d 份额旁，数据符号不同。",
+    "can_change": [
+      "头像可换为中性 P₀/P₁ 文本标识。",
+      "可去掉装束与颜色。"
+    ],
+    "substitution": "两处都用 P₀/P₁ 短标签连接其输入及份额，身份与数据归属保留，视觉快速识别更多依赖读字。",
+    "reading_cost": "若多方形象接近，要增加适合黑白的文字标识。",
+    "layout_cost": null,
+    "evidence_ids": [
+      "E2",
+      "E4",
+      "E5"
+    ],
+    "status": "single_source",
+    "id": "U039-P4-GP2",
+    "track": "P4",
+    "paper": "U039",
+    "source": "deep/U039/P4/shared-lookup-vector-symbols/primitives.json",
+    "scope": "图 2 的查找向量、输入位串、主体复现及输出记号。仅分析图元和局部身份标记。",
+    "evidence": [
+      {
+        "location": "第 6 页图 2 中部。原 PDF 5× 核查输入、头像、份额及阶段字样。",
+        "source_type": "原图"
+      },
+      {
+        "location": "第 6 页 §3 及 §3.1。",
+        "source_type": "正文"
+      },
+      {
+        "location": "第 8 页 §3.2 Two-round equality testing 首引图 2，第 8–9 页。",
+        "source_type": "正文"
+      }
+    ]
+  },
+  {
+    "name": "用稳定类别标识区分物理接入与逻辑网络",
+    "trigger": "分布式测量包含当地接入设施与面向多个位置的逻辑网络，角色差异影响阅读。",
+    "must_preserve": [
+      "网络设施、探针与逻辑网络能分别辨认。"
+    ],
+    "reject_if": "如果两个对象都只是同一网络的两个视图，分配不同类别会暗示技术上是两个网络。",
+    "observed_variant": "原图以天线、Probe 矩形和标 VPN 的云相区分。",
+    "can_change": [
+      "轮廓可换，保留具体角色字样。"
+    ],
+    "substitution": "改用统一矩形分别写蜂窝接入、测量设备与管理 VPN。类别保持，读者更多依赖文字。",
+    "reading_cost": "图符可能比缩写易扫视，精确定义仍依赖标签。",
+    "layout_cost": null,
+    "evidence_ids": [
+      "E1",
+      "E2",
+      "E4"
+    ],
+    "status": "single_source",
+    "id": "U041-P4-GP1",
+    "track": "P4",
+    "paper": "U041",
+    "source": "deep/U041/P4/mobileatlas-role-symbols/primitives.json",
+    "scope": "图 4 的移动网络、探针、逻辑网络、管理接口与 SIM 图元。仅记录测量架构的局部表示。",
+    "evidence": [
+      {
+        "location": "第 8 页图 4 左侧三行与中央。",
+        "source_type": "原图"
+      },
+      {
+        "location": "第 8 页图 4 右侧和底部。",
+        "source_type": "原图"
+      },
+      {
+        "location": "第 7 页 §5 目标图首引及架构列表。",
+        "source_type": "正文"
+      }
+    ]
+  },
+  {
+    "name": "同构对象复用类别名并用属性标实例",
+    "trigger": "共享角色与个体属性同时重要，属性在当前图可辨个体。",
+    "must_preserve": [
+      "实例属于同一类别。",
+      "读者能区分被显示的每个实例。"
+    ],
+    "reject_if": "同地区有多台探针而读者需逐台定位时，只用地区码会混淆。",
+    "observed_variant": "三处 Probe 用行内地点代码，SIM A–D 通过字母区别。",
+    "can_change": [
+      "属性可内嵌或作为邻接短签。"
+    ],
+    "substitution": "在同形对象框中写角色与属性两行，信息保持，单个框需更多面积。",
+    "reading_cost": "增加短签但无需为每个对象发明不同外形。",
+    "layout_cost": null,
+    "evidence_ids": [
+      "E1",
+      "E2",
+      "E4",
+      "E5"
+    ],
+    "status": "single_source",
+    "id": "U041-P4-GP2",
+    "track": "P4",
+    "paper": "U041",
+    "source": "deep/U041/P4/mobileatlas-role-symbols/primitives.json",
+    "scope": "图 4 的移动网络、探针、逻辑网络、管理接口与 SIM 图元。仅记录测量架构的局部表示。",
+    "evidence": [
+      {
+        "location": "第 8 页图 4 左侧三行与中央。",
+        "source_type": "原图"
+      },
+      {
+        "location": "第 8 页图 4 右侧和底部。",
+        "source_type": "原图"
+      },
+      {
+        "location": "第 7 页 §5 目标图首引及架构列表。",
+        "source_type": "正文"
+      },
+      {
+        "location": "第 8–9 页 §6。",
+        "source_type": "正文"
+      }
+    ]
+  },
+  {
+    "name": "让自动化模式跨阶段保持同一编码",
+    "trigger": "相同执行模式在多个阶段出现。阶段归属还可用独立文本或边界给出。",
+    "must_preserve": [
+      "相同模式可跨阶段复认。",
+      "阶段及执行模式是可独立辨认的信息。"
+    ],
+    "reject_if": "若同一个框混合自动与人工但任务要逐项判断，给整框单一模式会隐藏分工。",
+    "observed_variant": "自动环节浅蓝跨左、中和右两阶段，阶段另用虚线和标题。",
+    "can_change": [
+      "可换纹理或文字，留可靠的非色相辅码。"
+    ],
+    "substitution": "用统一的‘自动’短签替代蓝底，类别保持，局部标签增多。",
+    "reading_cost": "颜色节约重复字样，但无色的场景需要新的线索。",
+    "layout_cost": null,
+    "evidence_ids": [
+      "E1",
+      "E2",
+      "E4",
+      "E5"
+    ],
+    "status": "single_source",
+    "id": "U042-P5-VP1",
+    "track": "P5",
+    "paper": "U042",
+    "source": "deep/U042/P5/lemix-modes-and-stages/visual.json",
+    "scope": "第 7 页通栏图 3。仅分析两类自动化标记、阶段层级及文字净空。",
+    "evidence": [
+      {
+        "location": "第 7 页图 3，整页与 5× 裁图。",
+        "source_type": "原图"
+      },
+      {
+        "location": "第 7 页图 3，上半与阶段分隔。",
+        "source_type": "原图"
+      },
+      {
+        "location": "第 6 页 §4 首引图 3，第 7 页 §§4.1.1–4.1.2。",
+        "source_type": "正文"
+      },
+      {
+        "location": "第 7 页图 3，生成区及测试区的 5× 局部。",
+        "source_type": "原图"
+      }
+    ]
+  },
+  {
+    "name": "用独立的标题和边界提示阶段层级",
+    "trigger": "同一模式可跨阶段，且各阶段包含不同组件。布局与组件已固定。",
+    "must_preserve": [
+      "读者能区分主要阶段、内部组件与章节引用。"
+    ],
+    "reject_if": "若阶段范围技术上重叠且读者必须看见共享组件，单一分隔会暗示互斥。",
+    "observed_variant": "黑色阶段名称位于底带，竖虚线分隔。蓝框中的节号靠近各自角色。",
+    "can_change": [
+      "可改用轻量范围带和短节号。"
+    ],
+    "substitution": "把虚线换成各阶段的轻量标题下划线，关联仍可查找，但在交接附近的边界需额外对齐。",
+    "reading_cost": "需要独立空间给阶段名，否则容易与局部标题混读。",
+    "layout_cost": null,
+    "evidence_ids": [
+      "E1",
+      "E2",
+      "E5"
+    ],
+    "status": "single_source",
+    "id": "U042-P5-VP2",
+    "track": "P5",
+    "paper": "U042",
+    "source": "deep/U042/P5/lemix-modes-and-stages/visual.json",
+    "scope": "第 7 页通栏图 3。仅分析两类自动化标记、阶段层级及文字净空。",
+    "evidence": [
+      {
+        "location": "第 7 页图 3，整页与 5× 裁图。",
+        "source_type": "原图"
+      },
+      {
+        "location": "第 7 页图 3，上半与阶段分隔。",
+        "source_type": "原图"
+      },
+      {
+        "location": "第 7 页图 3，生成区及测试区的 5× 局部。",
+        "source_type": "原图"
+      }
+    ]
+  },
+  {
+    "name": "共享对象后并列两条证据链",
+    "trigger": "两类证据在入库对象上共享参考，处理和交付可分别辨认，读者需要看出独立来源与共用分析位置。",
+    "must_preserve": "共用参考对象与每类证据的去向。",
+    "reject_if": "若一支必须使用另一支的输出，独立并列会让读者遗漏该依赖。",
+    "observed_variant": "共同数据和结果在中线，两支分别位于上、下。",
+    "can_change": "可旋转方向和改变支路间距，或在一条分支另加外证入口。",
+    "substitution": "改为两幅各自独立的面板，并重复数据和结果名。关系仍可恢复，但需要读者配对。",
+    "reading_cost": null,
+    "layout_cost": "增加一条支路高度和转接空间。",
+    "evidence_ids": [
+      "R2",
+      "R3",
+      "R4",
+      "R5",
+      "F2",
+      "F3",
+      "W1",
+      "W2"
+    ],
+    "status": "single_source",
+    "id": "U043-P1-L1",
+    "track": "P1",
+    "paper": "U043",
+    "source": "deep/U043/P1/firmware-measurement-evidence-branches/layout.json",
+    "scope": "图 8 全幅固件分析流程，不含正文、图注和同页图 7。",
+    "evidence": []
+  },
+  {
+    "name": "在汇合前保留独立中间产物",
+    "trigger": "不同证据可形成分别命名的中间结果，而总图需要让读者在进入共同目的地前找到每份交付。",
+    "must_preserve": "各证据所属处理和归属。",
+    "reject_if": "若不存在可单独辨认的中间证据，加入独立产物区会暗示可取得的交付物。",
+    "observed_variant": "两条支路各有一个位于处理框右侧、汇合前的圆筒。",
+    "can_change": "可将产物换成短名或将汇合改成分别入框。",
+    "substitution": "省去产物占位，将产物名作为从处理框发出的边标。技术依赖仍在，独立产物的查看位置不再明确。",
+    "reading_cost": null,
+    "layout_cost": "比只画一条出口更多占用纵横空间。",
+    "evidence_ids": [
+      "R3",
+      "R4",
+      "R5",
+      "F4",
+      "F5",
+      "W2"
+    ],
+    "status": "single_source",
+    "id": "U043-P1-L2",
+    "track": "P1",
+    "paper": "U043",
+    "source": "deep/U043/P1/firmware-measurement-evidence-branches/layout.json",
+    "scope": "图 8 全幅固件分析流程，不含正文、图注和同页图 7。",
+    "evidence": []
+  },
+  {
+    "name": "把各级降低组织成一个编译模块",
+    "trigger": "多级编译的技术目标随抽象层而变，读者需恢复技术分工和输出用途。",
+    "must_preserve": [
+      "各级处理对象和目标。",
+      "逐级降低形成目标内核。"
+    ],
+    "reject_if": "若本来是可任选、互不依赖的优化插件，串成降低步骤会误导执行或依赖关系。",
+    "observed_variant": "四个同级白框共处编译范围，左源代码右目标内核。",
+    "can_change": [
+      "可以采用带输入输出列的顺序表。",
+      "只在必要处标全部中间表示。"
+    ],
+    "substitution": "以四条职责和对应抽象层的表代替四框。职责保留，但连续变换的读法须由顺序明确。",
+    "reading_cost": "各级命名占空间，不过能降低把目标后端和编译阶段混读的风险。",
+    "layout_cost": null,
+    "evidence_ids": [
+      "E1",
+      "E3",
+      "E4",
+      "E5",
+      "E6"
+    ],
+    "status": "single_source",
+    "id": "U044-P2-MP1",
+    "track": "P2",
+    "paper": "U044",
+    "source": "deep/U044/P2/heco-multilevel-compilation/modules.json",
+    "scope": "图 2 的 HECO Compiler 内框。源代码、目标内核和 Target Options 仅用于核对接口及边界。",
+    "evidence": [
+      {
+        "location": "第 5 页图 2 上半，整页与原 PDF 5× 核对。",
+        "source_type": "原图"
+      },
+      {
+        "location": "第 5 页图 2 编译框右侧与下半。原 PDF 5×。",
+        "source_type": "原图"
+      },
+      {
+        "location": "第 5 页图 2 图注。",
+        "source_type": "图注"
+      },
+      {
+        "location": "第 5 页 §§3.1–3.2，首次正文指向图 2。",
+        "source_type": "正文"
+      },
+      {
+        "location": "第 6 页 §§3.3–3.4 与第 7 页 §3.4。",
+        "source_type": "正文"
+      }
+    ]
+  },
+  {
+    "name": "用各层代表对象说明处理差异",
+    "trigger": "阶段名存在相似词，但各自作用于不同结构且与后续阅读有关。",
+    "must_preserve": [
+      "各级对象类别可辨。",
+      "示意和该级真实实现范围可区分。"
+    ],
+    "reject_if": "如果读者需检查 IR 等价性或参数正确性，只显示结构样例会给出不足的接口证据。",
+    "observed_variant": "用程序结构、算术图、环表达式和设备图标做局部对照。",
+    "can_change": [
+      "可把含糊纹理换为具体结构短语。",
+      "可只对相邻易混两级保留示例。"
+    ],
+    "substitution": "把局部小图替换为对象与处理动作一句话，保留差异，但失去结构速读。",
+    "reading_cost": "每个小框多占对象示意空间，细节过小会靠文字补偿。",
+    "layout_cost": null,
+    "evidence_ids": [
+      "E1",
+      "E2",
+      "E3",
+      "E5",
+      "E6"
+    ],
+    "status": "single_source",
+    "id": "U044-P2-MP2",
+    "track": "P2",
+    "paper": "U044",
+    "source": "deep/U044/P2/heco-multilevel-compilation/modules.json",
+    "scope": "图 2 的 HECO Compiler 内框。源代码、目标内核和 Target Options 仅用于核对接口及边界。",
+    "evidence": [
+      {
+        "location": "第 5 页图 2 上半，整页与原 PDF 5× 核对。",
+        "source_type": "原图"
+      },
+      {
+        "location": "第 5 页图 2 编译器四个局部，5× 比较同图载体。",
+        "source_type": "原图"
+      },
+      {
+        "location": "第 5 页图 2 编译框右侧与下半。原 PDF 5×。",
+        "source_type": "原图"
+      },
+      {
+        "location": "第 5 页 §§3.1–3.2，首次正文指向图 2。",
+        "source_type": "正文"
+      },
+      {
+        "location": "第 6 页 §§3.3–3.4 与第 7 页 §3.4。",
+        "source_type": "正文"
+      }
+    ]
+  },
+  {
+    "name": "在更新状态处分开回路和条件出口",
+    "trigger": "迭代结果是两种去向的共同来源，读者需要辨认何时继续、何时结束。",
+    "must_preserve": [
+      "更新状态作为下一轮输入。",
+      "终止条件成立后才转入输出。"
+    ],
+    "reject_if": "如果同一状态必须同时送审和继续计算，用互斥停止分支会错误暗示二选一。",
+    "observed_variant": "P8 上返区域处理框，P9 右折向下越过外虚界，旁注 Fixed-point。",
+    "can_change": [
+      "可对两条路径都标条件。",
+      "允许改用判定节点，只要不暗示独立执行者。"
+    ],
+    "substitution": {
+      "change": "把停止条件移入与出口相连的判定框，其余端点不变。",
+      "retained": "保留同一更新状态的两个去向与固定点条件。",
+      "loss": "增加一个可见中转，需要防止误读为具有独立处理语义的组件。"
+    },
+    "reading_cost": "条件文字需能正确绑定出口，不能只落在两条线的交界处。",
+    "layout_cost": null,
+    "evidence_ids": [
+      "E1",
+      "E2",
+      "E5",
+      "E6"
+    ],
+    "status": "single_source",
+    "id": "U050-P3-IP1",
+    "track": "P3",
+    "paper": "U050",
+    "source": "deep/U050/P3/sailr-fixed-point-interaction/interactions.json",
+    "scope": "图 3 中前处理、区域处理组、去优化与输出的模块级交互。图标内环形笔画和代码样例不计路径。",
+    "evidence": [
+      {
+        "location": "第 7 页图 3，原 PDF 5× 放大核对左框及上方内框。",
+        "source_type": "原图"
+      },
+      {
+        "location": "第 7 页图 3，原 PDF 5× 放大核对下方反馈与出口。",
+        "source_type": "原图"
+      },
+      {
+        "location": "第 7–8 页 §4.1.2。",
+        "source_type": "正文"
+      },
+      {
+        "location": "第 8 页 §4.1.2 Deoptimization 后的输出段。",
+        "source_type": "正文"
+      }
+    ]
+  },
+  {
+    "name": "按可证粒度标组级交接与内部端点",
+    "trigger": "一个复合阶段同时存在可见内部顺序和对外输入或反馈，外部关系只需定位到阶段级。",
+    "must_preserve": [
+      "阶段组是外部交接端点。",
+      "内部步骤可有另行确认的端点。"
+    ],
+    "reject_if": "当不同外部输入必须路由到不同内部节点时，仅画组级端点会漏掉实际消费方。",
+    "observed_variant": "P3、P8 指向区域处理实框邻域，P4、P5 则直接接到两个子框边缘。",
+    "can_change": [
+      "可用显式组接口或写出组名。",
+      "保留外部与内部线各自的端点粒度。"
+    ],
+    "substitution": {
+      "change": "把组级外部箭接到标名的组接口，而非仅靠近轮廓。",
+      "retained": "阶段归属和内部关系仍可读，仍未指认具体子框。",
+      "loss": "组边界多一个占位的接口标签。"
+    },
+    "reading_cost": "若边框很弱或端点留空过大，需要标签避免歧义。",
+    "layout_cost": null,
+    "evidence_ids": [
+      "E1",
+      "E2",
+      "E4",
+      "E5"
+    ],
+    "status": "single_source",
+    "id": "U050-P3-IP2",
+    "track": "P3",
+    "paper": "U050",
+    "source": "deep/U050/P3/sailr-fixed-point-interaction/interactions.json",
+    "scope": "图 3 中前处理、区域处理组、去优化与输出的模块级交互。图标内环形笔画和代码样例不计路径。",
+    "evidence": [
+      {
+        "location": "第 7 页图 3，原 PDF 5× 放大核对左框及上方内框。",
+        "source_type": "原图"
+      },
+      {
+        "location": "第 7 页图 3，原 PDF 5× 放大核对下方反馈与出口。",
+        "source_type": "原图"
+      },
+      {
+        "location": "第 7 页 §4.1、§4.1.1，含图 3 首引。",
+        "source_type": "正文"
+      },
+      {
+        "location": "第 7–8 页 §4.1.2。",
+        "source_type": "正文"
+      }
+    ]
+  }
+]

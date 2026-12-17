@@ -1,0 +1,163 @@
+[
+  {
+    "file": "home.xml",
+    "page": "index.html",
+    "title": "LLM 驱动安全研究：投稿自查清单与审稿防御范式",
+    "url": "https://mcniyfj5bw9b.feishu.cn/wiki/O2mDwYJc3i6R8VkrxB8c7bAlnoe",
+    "revision": 69
+  },
+  {
+    "file": "1.xml",
+    "page": "pages/1.html",
+    "title": "03 选题与设计｜必要性、创新、分工、验证",
+    "url": "https://mcniyfj5bw9b.feishu.cn/wiki/BLiaw7p7QiPXQVkyl5Yc8fRDnZb",
+    "revision": 6
+  },
+  {
+    "file": "2.xml",
+    "page": "pages/2.html",
+    "title": "顶会 LLM 安全论文架构图（Architecture Figure）实战手册",
+    "url": "https://mcniyfj5bw9b.feishu.cn/wiki/JRrVwyU2FiO8Btk8fZLc6VL8njP",
+    "revision": 8
+  },
+  {
+    "file": "3.xml",
+    "page": "pages/3.html",
+    "title": "04 实验与归因｜真值、基线、消融、等预算",
+    "url": "https://mcniyfj5bw9b.feishu.cn/wiki/C1kJwQeLQiAI0xky44hcuryYnbc",
+    "revision": 6
+  },
+  {
+    "file": "4.xml",
+    "page": "pages/4.html",
+    "title": "02 实验工作表｜对照、数据记录与结果判读",
+    "url": "https://mcniyfj5bw9b.feishu.cn/wiki/Q1fqwl4VdiW225khydocibaznCg",
+    "revision": 2
+  },
+  {
+    "file": "5.xml",
+    "page": "pages/5.html",
+    "title": "05 结论边界｜模型依赖、失败、泛化",
+    "url": "https://mcniyfj5bw9b.feishu.cn/wiki/WGSYwc8FHiydfvkjW79clvWnnqh",
+    "revision": 5
+  },
+  {
+    "file": "6.xml",
+    "page": "pages/6.html",
+    "title": "06 成本与复现｜资源曲线、独立复跑与投稿检查",
+    "url": "https://mcniyfj5bw9b.feishu.cn/wiki/Cye9wHvH1iyyx5kQcfhc17yMnPc",
+    "revision": 4
+  },
+  {
+    "file": "7.xml",
+    "page": "pages/7.html",
+    "title": "01 从研究主张到论文初稿｜贯穿示例与验收",
+    "url": "https://mcniyfj5bw9b.feishu.cn/wiki/HBZcwYY08iA7mQk4zyictpJsndg",
+    "revision": 2
+  },
+  {
+    "file": "8.xml",
+    "page": "pages/8.html",
+    "title": "[USENIX '26] iFinder — 5G 核心网隐式信任错误多智能体挖掘",
+    "url": "https://mcniyfj5bw9b.feishu.cn/wiki/KdP6wCdf3i6G94kJzFicp4v7nth",
+    "revision": 8
+  },
+  {
+    "file": "9.xml",
+    "page": "pages/9.html",
+    "title": "[USENIX Security '24] mGPTFuzz — 啃下 1,258 页 Matter 规范的黑盒物联网模糊测试器",
+    "url": "https://mcniyfj5bw9b.feishu.cn/wiki/DkEMw4Gr6iy7BtkEvcscOh7WnJg",
+    "revision": 6
+  },
+  {
+    "file": "10.xml",
+    "page": "pages/10.html",
+    "title": "[NDSS '25] PropertyGPT — 用 RAG 迁移人类审计属性 + 自研符号执行器，把智能合约形式化验证打通",
+    "url": "https://mcniyfj5bw9b.feishu.cn/wiki/M5ABwdM4Nib6MGk0GygcYtqUn5b",
+    "revision": 6
+  },
+  {
+    "file": "11.xml",
+    "page": "pages/11.html",
+    "title": "[CCS '26] PDFuzzer — 从千页手册与差分轨迹挖出 31 个 PDF Reader JS 引擎 0-day 的混合模糊测试器",
+    "url": "https://mcniyfj5bw9b.feishu.cn/wiki/My1EwZpqUiZvaUkRrXuczoJfnid",
+    "revision": 6
+  },
+  {
+    "file": "12.xml",
+    "page": "pages/12.html",
+    "title": "[USENIX '26] SPAR — 用两个 LLM 任务对抗互搏提取精确协议格式规范",
+    "url": "https://mcniyfj5bw9b.feishu.cn/wiki/AetywlE5ainQl2kPfR4cJXlBnMc",
+    "revision": 6
+  },
+  {
+    "file": "13.xml",
+    "page": "pages/13.html",
+    "title": "[NDSS '26] LogicFuzz — 靠语义依赖图与使能信号模板驯服大模型、直打闭源商业 PLC 固件指令的硬件 Fuzzer",
+    "url": "https://mcniyfj5bw9b.feishu.cn/wiki/GaKCw8epkioiUWkCmndcCDZjnJd",
+    "revision": 6
+  },
+  {
+    "file": "14.xml",
+    "page": "pages/14.html",
+    "title": "[S&P '26] SpecAuditor — 先用差分验证从历史补丁洗出“实体-约束”审计规范，再让大模型精准扫穿 2900 万行 Linux 内核",
+    "url": "https://mcniyfj5bw9b.feishu.cn/wiki/OdBcwi16ZihfobkapfpcgJ2NnIc",
+    "revision": 6
+  },
+  {
+    "file": "15.xml",
+    "page": "pages/15.html",
+    "title": "[USENIX '26] PANGOLIN — 跨语言后端抽规范、把 45 个隐藏接口 0-day 撕出来的真机 IoT Fuzzer",
+    "url": "https://mcniyfj5bw9b.feishu.cn/wiki/TpiSwGQjDiKNwSksyYocEZtSneg",
+    "revision": 6
+  },
+  {
+    "file": "16.xml",
+    "page": "pages/16.html",
+    "title": "[USENIX Security '25] AgentFuzz — 用定向灰盒 Fuzzing 专治 LLM Agent 里的“提示词直通危险函数”污点漏洞",
+    "url": "https://mcniyfj5bw9b.feishu.cn/wiki/Xzc8wLzUSidafIkjtCDcEEufnUc",
+    "revision": 6
+  },
+  {
+    "file": "17.xml",
+    "page": "pages/17.html",
+    "title": "[NDSS '24] ChatAFL — 把 LLM 当“语法翻译官”和“破壁救火员”的灰盒协议 Fuzzer",
+    "url": "https://mcniyfj5bw9b.feishu.cn/wiki/WfIjw2NfJicd07kdAlhcKzJhnFg",
+    "revision": 6
+  },
+  {
+    "file": "18.xml",
+    "page": "pages/18.html",
+    "title": "[NDSS '26] FirmAgent — 拿 Fuzzing 当探路兵给大模型锚定真污点源头的 IoT 固件混合审计系统",
+    "url": "https://mcniyfj5bw9b.feishu.cn/wiki/Lmt3wNlFNi3yd4k1rvXcTGtUnge",
+    "revision": 6
+  },
+  {
+    "file": "19.xml",
+    "page": "pages/19.html",
+    "title": "[S&P '26] deepSURF — 把 Rust 编译器静态分析焊进底座，再用推理模型把 Fuzz Harness 拧进深层 unsafe 代码",
+    "url": "https://mcniyfj5bw9b.feishu.cn/wiki/EhYowpvFBi74wWkAdajcJSqJnAr",
+    "revision": 6
+  },
+  {
+    "file": "20.xml",
+    "page": "pages/20.html",
+    "title": "一、网络与通信协议安全（3 篇）",
+    "url": "https://mcniyfj5bw9b.feishu.cn/wiki/GQdNwt1xsiHFzukVRIecr5G7nbe",
+    "revision": 7
+  },
+  {
+    "file": "21.xml",
+    "page": "pages/21.html",
+    "title": "二、IoT 固件与工业控制系统安全（4 篇）",
+    "url": "https://mcniyfj5bw9b.feishu.cn/wiki/DKcrwvaPmiFijmk9UFvcm7janUe",
+    "revision": 7
+  },
+  {
+    "file": "22.xml",
+    "page": "pages/22.html",
+    "title": "三、跨领域高价值顶会范式（5 篇）",
+    "url": "https://mcniyfj5bw9b.feishu.cn/wiki/I8YjwgnGniJIx0k5nvicx38Wnld",
+    "revision": 7
+  }
+]

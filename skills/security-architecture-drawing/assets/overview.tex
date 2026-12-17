@@ -1,0 +1,141 @@
+% Method overview figure template (method-overview-figure skill).
+% All sizes derive from three lengths: body font \Fbody (F), figure font \Ffig (f), module height \uu (u).
+% Compile: xelatex -interaction=nonstopmode -halt-on-error overview.tex
+% Icons (pics) are drawn around their centre with radius ~0.3u: keep >= 0.35u from box borders.
+\documentclass[tikz,border=2pt]{standalone}
+\usepackage[T1]{fontenc}
+\usepackage{helvet}                       % sans-serif, as in most CCS/NDSS overview figures
+\renewcommand{\familydefault}{\sfdefault}
+\IfFileExists{sansmath.sty}{\usepackage{sansmath}\sansmath}{}
+\usetikzlibrary{positioning,fit,calc,arrows.meta,shapes.geometric,shapes.arrows,shapes.misc,
+                decorations.pathreplacing,backgrounds}
+
+% ---------- step 5: geometry ----------------------------------------------------------------
+\newlength{\Fbody}\setlength{\Fbody}{9pt}          % body font: ACM (CCS) 9pt, IEEE (NDSS) 10pt
+\newlength{\Ffig}\setlength{\Ffig}{0.75\Fbody}       % figure font: 0.65-0.8 F, never below 0.6 F
+\newcommand{\lines}{2}                    % lines of text in a standard module
+\newlength{\uu}\setlength{\uu}{\dimexpr(\Ffig*12*\lines+\Ffig*8)/10\relax}   % 1u = (1.2 lines + 0.8) f
+% font of k times the figure font, line spacing 1.2: \fsz{1}, \fsz{0.9}, ...
+\newcommand{\fsz}[1]{\fontsize{\the\dimexpr#1\Ffig\relax}{\the\dimexpr#1\Ffig*12/10\relax}\selectfont}
+\newcommand{\figfont}{\fsz{1}}
+
+% ---------- step 4: colours (at most 2-3 semantic colours, explain them in the caption) -------
+\definecolor{own}{HTML}{4472C4}           % e.g. our components
+\definecolor{ext}{HTML}{8E7CC3}           % e.g. third-party / existing tools
+\definecolor{core}{HTML}{C0392B}          % e.g. emphasis for the core contribution
+\definecolor{ink}{HTML}{333333}
+
+\tikzset{
+  every node/.style={font=\figfont, text=ink, execute at begin node={\hyphenpenalty=10000\exhyphenpenalty=10000}},  % no word breaks inside boxes
+  % modules
+  box/.style={draw=ink, rounded corners=0.12\uu, minimum height=\uu, align=center,
+              text width=#1, inner sep=0.15\uu, fill=white},
+  box/.default={2.6\uu},
+  ownbox/.style={box=#1, fill=own!12, draw=own!70!black},
+  ownbox/.default={2.6\uu},
+  extbox/.style={box=#1, fill=ext!14, draw=ext!70!black},
+  extbox/.default={2.6\uu},
+  corebox/.style={box=#1, fill=core!10, draw=core!80!black, line width=0.9pt},
+  corebox/.default={2.6\uu},
+  data/.style={draw=ink, align=center, inner sep=0.12\uu, font=\figfont\itshape},
+  plain/.style={align=center, inner sep=0.1\uu},
+  % groups: stages, lanes, panels
+  group/.style={draw=ink!60, dashed, rounded corners=0.2\uu, inner xsep=0.35\uu,
+                inner ysep=0.35\uu},
+  panel/.style={draw=#1!60, fill=#1!6, rounded corners=0.25\uu, inner sep=0.35\uu},
+  grouptitle/.style={font=\figfont\bfseries, inner sep=0.1\uu},
+  % layers / lanes: frame with the title outside its top-left corner (never on the border line).
+  % equal widths: fit every frame to the same two x-coordinates, e.g. fit=(a)(b)(Lx |- a)(Rx |- a)
+  frame/.style={draw=ink!70, rounded corners=0.25\uu, inner xsep=0.35\uu, inner ysep=0.3\uu},
+  frametitle/.style={grouptitle, anchor=south west, inner xsep=0.05\uu, inner ysep=0.08\uu},
+  stagetitle/.style={font=\fsz{1.1}\bfseries, inner sep=0.1\uu},
+  % connections
+  >/.expanded={Stealth[length=\the\dimexpr0.55\Ffig\relax, width=\the\dimexpr0.45\Ffig\relax]},  % expanded: arrow specs cannot hold registers
+  flow/.style={->, draw=ink, line width=0.6pt},
+  opt/.style={->, draw=ink, dashed, line width=0.6pt},
+  cross/.style={->, draw=ink, line width=1.6pt},                  % between stages / lanes
+  feedback/.style={->, draw=core!80!black, line width=0.8pt, rounded corners=0.15\uu},
+  bigarrow/.style={single arrow, draw=ink, fill=white, minimum height=1.2\uu,
+                   single arrow head extend=0.18\uu, inner sep=0.12\uu},
+  elabel/.style={font=\fsz{0.9}, fill=white, inner sep=0.05\uu},
+  num/.style={circle, draw=ink, fill=white, inner sep=0pt, minimum size=1.15\Ffig,
+               font=\fsz{0.8}\bfseries},
+  brace/.style={decorate, decoration={brace, amplitude=0.25\uu}, draw=ink, line width=0.6pt},
+  divider/.style={draw=ink!50, dash dot, line width=0.6pt},
+}
+
+% ---------- small self-drawn icons (no font packages needed) ---------------------------------
+\tikzset{
+  pics/db/.style={code={%                      data store
+    \draw[ink, fill=own!10] (-0.3\uu,-0.3\uu) -- (-0.3\uu,0.25\uu)
+      arc[start angle=180, end angle=360, x radius=0.3\uu, y radius=0.09\uu]
+      -- (0.3\uu,-0.3\uu) arc[start angle=360, end angle=180, x radius=0.3\uu, y radius=0.09\uu];
+    \draw[ink, fill=own!20] (0,0.25\uu) ellipse [x radius=0.3\uu, y radius=0.09\uu];}},
+  pics/doc/.style={code={%                     file / program
+    \draw[ink, fill=white] (-0.22\uu,-0.3\uu) -- (-0.22\uu,0.3\uu) -- (0.1\uu,0.3\uu) -- (0.22\uu,0.18\uu)
+      -- (0.22\uu,-0.3\uu) -- cycle;
+    \foreach \y in {0.1,-0.02,-0.14} \draw[ink!60] (-0.13\uu,\y\uu) -- (0.13\uu,\y\uu);}},
+  pics/gear/.style={code={%                    processing / mutation
+    \foreach \a in {0,45,...,315} \fill[ink!70] (\a:0.2\uu) circle (0.07\uu);
+    \draw[ink, fill=white, line width=0.8pt] (0,0) circle (0.2\uu);
+    \draw[ink] (0,0) circle (0.07\uu);}},
+  pics/lens/.style={code={%                    inspection / screening
+    \draw[ink, line width=0.8pt] (-0.05\uu,0.05\uu) circle (0.16\uu);
+    \draw[ink, line width=1.4pt] (0.07\uu,-0.07\uu) -- (0.24\uu,-0.24\uu);}},
+  pics/warn/.style={code={%                    alert / output
+    \draw[core, fill=core!15, line width=0.8pt, rounded corners=0.02\uu]
+      (0,0.28\uu) -- (0.3\uu,-0.22\uu) -- (-0.3\uu,-0.22\uu) -- cycle;
+    \node[font=\bfseries\fsz{0.9}, text=core] at (0,-0.02\uu) {!};}},
+  pics/chip/.style={code={%                    device / firmware
+    \draw[ink, fill=ink!10] (-0.2\uu,-0.2\uu) rectangle (0.2\uu,0.2\uu);
+    \foreach \t in {-0.1,0,0.1} {\draw[ink] (\t\uu,0.2\uu) -- (\t\uu,0.28\uu); \draw[ink] (\t\uu,-0.2\uu) -- (\t\uu,-0.28\uu);
+      \draw[ink] (0.2\uu,\t\uu) -- (0.28\uu,\t\uu); \draw[ink] (-0.2\uu,\t\uu) -- (-0.28\uu,\t\uu);}}},
+  pics/user/.style={code={%                    user / analyst
+    \fill[ink!70] (0,0.14\uu) circle (0.1\uu);
+    \fill[ink!70] (-0.18\uu,-0.28\uu) .. controls (-0.18\uu,0.02\uu) and (0.18\uu,0.02\uu) .. (0.18\uu,-0.28\uu) -- cycle;}},
+  pics/devil/.style={code={%                   attacker
+    \fill[core] (0,0) circle (0.18\uu);
+    \fill[core] (-0.14\uu,0.1\uu) -- (-0.2\uu,0.3\uu) -- (-0.04\uu,0.16\uu) -- cycle;
+    \fill[core] (0.14\uu,0.1\uu) -- (0.2\uu,0.3\uu) -- (0.04\uu,0.16\uu) -- cycle;
+    \fill[white] (-0.07\uu,0.03\uu) circle (0.03\uu) (0.07\uu,0.03\uu) circle (0.03\uu);}},
+  pics/nn/.style={code={%                      model / LLM
+    \foreach \x/\n in {-0.22/3,0/4,0.22/2} \foreach \i in {1,...,\n}
+      \fill[own!70!black] (\x\uu,{(\i-(\n+1)/2)*0.14\uu}) circle (0.035\uu);
+    \foreach \i in {1,2,3} \foreach \j in {1,...,4}
+      \draw[ink!40, line width=0.2pt] (-0.22\uu,{(\i-2)*0.14\uu}) -- (0,{(\j-2.5)*0.14\uu});
+    \foreach \i in {1,...,4} \foreach \j in {1,2}
+      \draw[ink!40, line width=0.2pt] (0,{(\i-2.5)*0.14\uu}) -- (0.22\uu,{(\j-1.5)*0.14\uu});}},
+}
+
+\begin{document}
+\begin{tikzpicture}[node distance=0.9\uu and 0.9\uu]
+% ---------- example: a three-stage pipeline with a feedback loop -----------------------------
+% Replace the contents; keep the pattern (stages as groups, cross-stage arrows thicker).
+\node[ownbox] (a1) {Input\\Preprocessing};
+\node[ownbox, below=0.6\uu of a1] (a2) {Feature\\Extraction};
+\node[corebox, right=1.6\uu of a1] (b1) {Core\\Analysis};
+\node[ownbox, below=0.6\uu of b1] (b2) {Refinement};
+\node[extbox, right=1.6\uu of b1] (c1) {Existing\\Checker};
+\node[box, below=0.6\uu of c1] (c2) {Report};
+\pic at ($(a1.west)+(-1.0\uu,-0.8\uu)$) {doc};
+\node[plain, below=0.15\uu] at ($(a1.west)+(-1.0\uu,-1.15\uu)$) {Program};
+
+\begin{scope}[on background layer]
+  \node[group, fit=(a1)(a2), label={[grouptitle]above:Stage I}] (g1) {};
+  \node[group, fit=(b1)(b2), label={[grouptitle]above:Stage II}] (g2) {};
+  \node[group, fit=(c1)(c2), label={[grouptitle]above:Stage III}] (g3) {};
+\end{scope}
+
+\draw[flow] ($(a1.west)+(-0.7\uu,-0.8\uu)$) -| ([xshift=-0.35\uu]a1.west) -- (a1.west);
+\draw[flow] (a1) -- (a2);
+\draw[cross] (a2.east) -- node[elabel, above] {features} (b2.west);
+\draw[flow] (b2) -- (b1);
+\draw[cross] (b1) -- (c1);
+\draw[flow] (c1) -- (c2);
+\draw[feedback] (c2.south) -- ++(0,-0.6\uu) -| node[elabel, pos=0.25, below] {feedback} (b2.south);
+\node[num] at ($(a1)!0.5!(a2)+(0.55\uu,0)$) {1};
+\node[num] at ($(a2.east)!0.5!(b2.west)+(0,-0.35\uu)$) {2};
+\node[num] at ($(b1.east)!0.5!(c1.west)+(0,0.35\uu)$) {3};
+\pic at ($(c2.east)+(0.6\uu,0)$) {warn};
+\end{tikzpicture}
+\end{document}
