@@ -1,0 +1,941 @@
+[
+  {
+    "id": "CF3",
+    "title": "On Bridging the Gap between Control Flow Integrity and Attestation Schemes",
+    "venue": "USENIX Security",
+    "year": 2024,
+    "page": 6,
+    "figure": 3,
+    "image": "figures/CF3.png",
+    "url": "https://www.usenix.org/conference/usenixsecurity24/presentation/ammar",
+    "pdf_local": "legacy-figure-library-v1.0/papers/CFA+.pdf",
+    "caption": "构建、运行与验证",
+    "findings": [
+      "正文把准备阶段、设备执行和外部验证连成一个过程。图中把前两者放在左侧，持续参与的验证方独占右侧。",
+      "蓝色和红色均标记新增组件。红色额外醒目是阅读判断，图注未给它单独指定威胁含义。"
+    ],
+    "mapping": [
+      {
+        "id": "CF3.1",
+        "kind": "G",
+        "mode": "container",
+        "section": "§4.3 · p.6",
+        "method": "构建阶段准备程序与参考信息",
+        "element": "Compiler side",
+        "why": "横向灰底带比下方设备区短，右上余量留给跨区标注。",
+        "region": [
+          0,
+          0,
+          70,
+          36
+        ]
+      },
+      {
+        "id": "CF3.2",
+        "kind": "N",
+        "mode": "split",
+        "section": "§4.3 · p.6",
+        "method": "已生成的程序部署到设备",
+        "element": "CFA+ enabled BIN × 2",
+        "why": "分别显示构建结果与设备中的副本，重复名称帮助追踪。",
+        "region": [
+          38,
+          11,
+          29,
+          51
+        ]
+      },
+      {
+        "id": "CF3.3",
+        "kind": "G",
+        "mode": "container",
+        "section": "§4.3 · p.6",
+        "method": "设备内部按执行环境区分组件",
+        "element": "User-space / Kernel / HW",
+        "why": "三行共用左侧标签槽，内容区保持同一起点。",
+        "region": [
+          4,
+          42,
+          67,
+          56
+        ]
+      },
+      {
+        "id": "CF3.4",
+        "kind": "R",
+        "mode": "drawn",
+        "section": "§4.3 · p.6",
+        "method": "验证方请求报告，设备返回报告",
+        "element": "Verifier ↔ Attestation Agent",
+        "why": "右侧窄列旁用两条分开的路径表示请求与返回。",
+        "region": [
+          61,
+          42,
+          38,
+          55
+        ]
+      },
+      {
+        "id": "CF3.5",
+        "kind": "R",
+        "mode": "drawn",
+        "section": "§4.3 · p.6",
+        "method": "准备参考信息供验证时使用",
+        "element": "generate reference meta-data",
+        "why": "外沿虚线避开了主区域。虚线本身没有通用的可选含义。",
+        "region": [
+          32,
+          0,
+          67,
+          15
+        ]
+      }
+    ]
+  },
+  {
+    "id": "TE2",
+    "title": "TEEzz: Fuzzing Trusted Applications on COTS Android Devices",
+    "venue": "IEEE S&P",
+    "year": 2023,
+    "page": 6,
+    "figure": 2,
+    "image": "figures/TE2.png",
+    "url": "https://doi.org/10.1109/sp46215.2023.10179302",
+    "pdf_local": "legacy-figure-library-v1.0/papers/TEEzz.pdf",
+    "caption": "四阶段总览与中间产物",
+    "findings": [
+      "方法按四个阶段展开，上排承担处理逻辑，下沿保留可辨认的阶段产物。",
+      "底带的部分箭头无法从正文唯一解释。勿据此推断跨阶段依赖，详情应查图 3。"
+    ],
+    "mapping": [
+      {
+        "id": "TE2.1",
+        "kind": "G",
+        "mode": "container",
+        "section": "§V-A · pp.5–6",
+        "method": "识别应用、服务和相关库",
+        "element": "Client Application Identification",
+        "why": "竖向呈现不同层次。上两排框宽不同但列中心对齐。",
+        "region": [
+          1,
+          1,
+          25,
+          78
+        ]
+      },
+      {
+        "id": "TE2.2",
+        "kind": "N",
+        "mode": "own",
+        "section": "§V-B · p.6",
+        "method": "用语法树表示接口定义",
+        "element": "AST / TU",
+        "why": "简化树形只传达中间表示的类别，未列出字段。",
+        "region": [
+          31,
+          24,
+          16,
+          43
+        ]
+      },
+      {
+        "id": "TE2.3",
+        "kind": "R",
+        "mode": "implicit",
+        "section": "§V-B · p.6",
+        "method": "同一表示关联两类生成物",
+        "element": "DBII Recorder / Type-Aware Mutators",
+        "why": "生成物分居边界和下沿，内部生成方向由图注补足。",
+        "region": [
+          31,
+          20,
+          22,
+          79
+        ]
+      },
+      {
+        "id": "TE2.4",
+        "kind": "N",
+        "mode": "split",
+        "section": "§V-C · p.7",
+        "method": "在两个接口层次记录交互",
+        "element": "Seed Recording",
+        "why": "两条短横带和对应记录标记沿同一纵轴排列。",
+        "region": [
+          50,
+          0,
+          24,
+          80
+        ]
+      },
+      {
+        "id": "TE2.5",
+        "kind": "N",
+        "mode": "own",
+        "section": "§V-C–D · pp.7–8",
+        "method": "保留交给后续阶段的种子集合",
+        "element": "Type- and State-Aware Seeds",
+        "why": "文档配集合图标，标签承担准确身份。",
+        "region": [
+          57,
+          81,
+          15,
+          18
+        ]
+      }
+    ]
+  },
+  {
+    "id": "TE3",
+    "title": "TEEzz: Fuzzing Trusted Applications on COTS Android Devices",
+    "venue": "IEEE S&P",
+    "year": 2023,
+    "page": 6,
+    "figure": 3,
+    "image": "figures/TE3.png",
+    "url": "https://doi.org/10.1109/sp46215.2023.10179302",
+    "pdf_local": "legacy-figure-library-v1.0/papers/TEEzz.pdf",
+    "caption": "从接口声明到局部语法树",
+    "findings": [
+      "对总览中的接口处理做局部展开。上半展示输入与结构，下半并列两类用途。",
+      "图中选取一个接口作示意，下方两块没有表示先后次序的箭头。"
+    ],
+    "mapping": [
+      {
+        "id": "TE3.1",
+        "kind": "R",
+        "mode": "drawn",
+        "section": "§V-B · p.6",
+        "method": "源声明转成语法树",
+        "element": "Interface Definition → AST",
+        "why": "左侧短样例与右侧分支树用宽箭头衔接。",
+        "region": [
+          0,
+          0,
+          99,
+          45
+        ]
+      },
+      {
+        "id": "TE3.2",
+        "kind": "N",
+        "mode": "split",
+        "section": "§V-B · p.6",
+        "method": "区分声明种类和字段",
+        "element": "TU / EnumDecl / RecordDecl / FuncDecl",
+        "why": "用具名内部节点分组，叶节点保留少量名称和类型。",
+        "region": [
+          42,
+          0,
+          57,
+          43
+        ]
+      },
+      {
+        "id": "TE3.3",
+        "kind": "G",
+        "mode": "implicit",
+        "section": "§V-B · pp.6–7",
+        "method": "两类下游用途需要不同细节",
+        "element": "DBII Hook / Type-Aware Mutator",
+        "why": "两个并列面板各自保留必要信息，上下对应由图注补足。",
+        "region": [
+          0,
+          43,
+          99,
+          56
+        ]
+      }
+    ]
+  },
+  {
+    "id": "SA4",
+    "title": "SAIN: Improving ICS Attack Detection Sensitivity via State-Aware Invariants",
+    "venue": "USENIX Security",
+    "year": 2024,
+    "page": 6,
+    "figure": 4,
+    "image": "figures/SA4.png",
+    "url": "https://www.usenix.org/conference/usenixsecurity24/presentation/abbas",
+    "pdf_local": "legacy-figure-library-v1.0/papers/SAIN.pdf",
+    "caption": "从状态识别到运行期监测",
+    "findings": [
+      "四个正文阶段各有标题，第二、三列之间显式保留不同来源，运行期留在末列。",
+      "编号对应阶段。列内阅读方向随连线变化，末列由下向上读。"
+    ],
+    "mapping": [
+      {
+        "id": "SA4.1",
+        "kind": "G",
+        "mode": "container",
+        "section": "§5.1 · pp.6–7",
+        "method": "从程序得到状态表示",
+        "element": "ICS State Identification",
+        "why": "输入、语法树生成、状态机提取垂直排列，内部只展开到动作层。",
+        "region": [
+          0,
+          0,
+          28,
+          98
+        ]
+      },
+      {
+        "id": "SA4.2",
+        "kind": "N",
+        "mode": "merged",
+        "section": "§5.1.2 · pp.6–7",
+        "method": "从依赖关系整理转移条件",
+        "element": "FSM Extraction",
+        "why": "依赖图与转移表压入一个框，具体对应见图 5。",
+        "region": [
+          4,
+          69,
+          20,
+          23
+        ]
+      },
+      {
+        "id": "SA4.3",
+        "kind": "G",
+        "mode": "container",
+        "section": "§5.2 · pp.7–9",
+        "method": "分出状态签名和两类约束",
+        "element": "State-aware Code-Level Invariants",
+        "why": "三个子项沿共同起点分叉，有各自的输出路径。",
+        "region": [
+          27,
+          0,
+          27,
+          98
+        ]
+      },
+      {
+        "id": "SA4.4",
+        "kind": "R",
+        "mode": "drawn",
+        "section": "§5.3 · p.9",
+        "method": "将状态数据与约束信息汇合",
+        "element": "State-Level Data Quantifier",
+        "why": "左侧多入口与上方输入分离，读者能沿线找回来源。",
+        "region": [
+          50,
+          29,
+          29,
+          63
+        ]
+      },
+      {
+        "id": "SA4.5",
+        "kind": "R",
+        "mode": "drawn",
+        "section": "§5.4 · p.9",
+        "method": "运行时依照状态使用已有结果",
+        "element": "State-aware Invariants → Runtime Monitor",
+        "why": "浅色结果块在主框下方，向上进入监测区。",
+        "region": [
+          77,
+          0,
+          23,
+          91
+        ]
+      }
+    ]
+  },
+  {
+    "id": "SA5",
+    "title": "SAIN: Improving ICS Attack Detection Sensitivity via State-Aware Invariants",
+    "venue": "USENIX Security",
+    "year": 2024,
+    "page": 7,
+    "figure": 5,
+    "image": "figures/SA5.png",
+    "url": "https://www.usenix.org/conference/usenixsecurity24/presentation/abbas",
+    "pdf_local": "legacy-figure-library-v1.0/papers/SAIN.pdf",
+    "caption": "依赖图与转移表对读",
+    "findings": [
+      "同一状态先给出依赖结构，再以条件和目标状态两列呈现转换后的记录。",
+      "图中没有把每个节点都连到单元格。只能按原标识和正文核对，不能假设逐格映射。"
+    ],
+    "mapping": [
+      {
+        "id": "SA5.1",
+        "kind": "N",
+        "mode": "split",
+        "section": "§5.1.2 · p.7",
+        "method": "分解一个状态内的依赖",
+        "element": "Program Dependency Graph",
+        "why": "保留状态根、分支和操作结果，不用层级深度表示时间。",
+        "region": [
+          0,
+          0,
+          100,
+          61
+        ]
+      },
+      {
+        "id": "SA5.2",
+        "kind": "R",
+        "mode": "drawn",
+        "section": "§5.1.2 · p.7",
+        "method": "区分代码依赖与数据依赖",
+        "element": "Code dependence / Data dependence",
+        "why": "局部图例直接解释两种线型，避免用虚线猜测可选性。",
+        "region": [
+          26,
+          57,
+          47,
+          11
+        ]
+      },
+      {
+        "id": "SA5.3",
+        "kind": "N",
+        "mode": "own",
+        "section": "§5.1.2 · p.7",
+        "method": "记录触发条件与目标状态",
+        "element": "Condition / toState",
+        "why": "条件占宽列，目标占窄列，一行对应一条转移记录。",
+        "region": [
+          1,
+          73,
+          98,
+          20
+        ]
+      },
+      {
+        "id": "SA5.4",
+        "kind": "R",
+        "mode": "implicit",
+        "section": "§5.1.2 · p.7",
+        "method": "由依赖结构得到对应的转移表",
+        "element": "子图 (a) 与 (b)",
+        "why": "上下分图加小标题，读者通过条件和对象名对照。",
+        "region": [
+          1,
+          62,
+          98,
+          37
+        ]
+      }
+    ]
+  },
+  {
+    "id": "CO4",
+    "title": "CO3: Concolic Co-execution for Firmware",
+    "venue": "USENIX Security",
+    "year": 2024,
+    "page": 9,
+    "figure": 4,
+    "image": "figures/CO4.png",
+    "url": "https://www.usenix.org/conference/usenixsecurity24/presentation/liu-changming",
+    "pdf_local": "legacy-figure-library-v1.0/papers/CO3.pdf",
+    "caption": "离线准备与双端协作",
+    "findings": [
+      "上部集中放一次性准备，下部用左右两端和中间通道区分持续通信。",
+      "右下的返回只画回工作站内部。不能把局部回线直接解释成跨端完整闭环。"
+    ],
+    "mapping": [
+      {
+        "id": "CO4.1",
+        "kind": "G",
+        "mode": "implicit",
+        "section": "§4 · p.6",
+        "method": "区分准备和在线执行",
+        "element": "Offline Preparation / Online Execution",
+        "why": "横向点线和上下短标签标出时间边界。",
+        "region": [
+          2,
+          1,
+          96,
+          39
+        ]
+      },
+      {
+        "id": "CO4.2",
+        "kind": "N",
+        "mode": "split",
+        "section": "§4–4.1 · p.6",
+        "method": "准备阶段产生供两端使用的不同结果",
+        "element": "Symbolic Binary / SVFG",
+        "why": "并列文档图标配独立名称，向下接入各自使用位置。",
+        "region": [
+          53,
+          3,
+          27,
+          39
+        ]
+      },
+      {
+        "id": "CO4.3",
+        "kind": "R",
+        "mode": "drawn",
+        "section": "§4 · p.6，图 4 · p.9",
+        "method": "两端交换不同方向的消息",
+        "element": "MCU / Workstation",
+        "why": "横向通道分行，箭头方向与短标签共同编码。",
+        "region": [
+          33,
+          36,
+          37,
+          32
+        ]
+      },
+      {
+        "id": "CO4.4",
+        "kind": "R",
+        "mode": "drawn",
+        "section": "§4 · p.6，图 4 · p.9",
+        "method": "后续迭代重新使用生成结果",
+        "element": "New Inputs",
+        "why": "外侧路径返回工作站处理模块，标签留在折返下端。",
+        "region": [
+          71,
+          42,
+          27,
+          57
+        ]
+      }
+    ]
+  },
+  {
+    "id": "GE3",
+    "title": "GeCos Replacing Experts: Generalizable and Comprehensible Industrial Intrusion Detection",
+    "venue": "USENIX Security",
+    "year": 2025,
+    "page": 5,
+    "figure": 3,
+    "image": "figures/GE3.png",
+    "url": "https://www.usenix.org/conference/usenixsecurity25/presentation/wolsing",
+    "pdf_local": "legacy-figure-library-v1.0/papers/GeCo.pdf",
+    "caption": "预测值、观测值与累积偏差",
+    "findings": [
+      "先得到预测量，再与观测量比较，最后通过小曲线呈现累计偏差和阈值关系。",
+      "曲线是方法示意，不能读成实验数据、刻度或测得的时延。"
+    ],
+    "mapping": [
+      {
+        "id": "GE3.1",
+        "kind": "N",
+        "mode": "merged",
+        "section": "§4.1–4.2 · p.5",
+        "method": "用历史状态和控制量表达模型",
+        "element": "Ax + Bu",
+        "why": "用一个短公式概括计算，具体建模细节交给正文。",
+        "region": [
+          0,
+          0,
+          49,
+          49
+        ]
+      },
+      {
+        "id": "GE3.2",
+        "kind": "R",
+        "mode": "drawn",
+        "section": "§4.1 · p.5",
+        "method": "对照预测状态和同期实测状态",
+        "element": "预测点与观测点",
+        "why": "两路来源收至同一坐标区域，通过形状和间距提示偏差。",
+        "region": [
+          35,
+          26,
+          29,
+          69
+        ]
+      },
+      {
+        "id": "GE3.3",
+        "kind": "N",
+        "mode": "own",
+        "section": "§4.1 · p.5",
+        "method": "累计偏差达到阈值时提示异常",
+        "element": "CUSUM",
+        "why": "局部折线、阈值和末端标记概括判据，正文说明含义。",
+        "region": [
+          68,
+          16,
+          32,
+          77
+        ]
+      }
+    ]
+  },
+  {
+    "id": "TR2",
+    "title": "Treebeard: A Scalable and Fault Tolerant ORAM Datastore",
+    "venue": "USENIX Security",
+    "year": 2025,
+    "page": 6,
+    "figure": 2,
+    "image": "figures/TR2.png",
+    "url": "https://www.usenix.org/conference/usenixsecurity25/presentation/setayesh",
+    "pdf_local": "legacy-figure-library-v1.0/papers/Treebeard.pdf",
+    "caption": "云存储与代理内部三层",
+    "findings": [
+      "把外部云存储与代理内部三层分开，层内重复实例，旁边用图例解释标记。",
+      "层级依据正文。图中位置不能证明物理主机数量，也不能单凭颜色认定信任域。"
+    ],
+    "mapping": [
+      {
+        "id": "TR2.1",
+        "kind": "G",
+        "mode": "container",
+        "section": "§4 · p.5",
+        "method": "区分外部存储与代理",
+        "element": "Cloud Storage",
+        "why": "上部以独立虚线围合多个云端图标，与下部层栈分开。",
+        "region": [
+          7,
+          0,
+          58,
+          47
+        ]
+      },
+      {
+        "id": "TR2.2",
+        "kind": "G",
+        "mode": "container",
+        "section": "§4 · p.5",
+        "method": "区分三个职责层次",
+        "element": "ORAM / Stash / Router Layer",
+        "why": "层名沿右侧对齐，重复实体沿左侧排列。",
+        "region": [
+          7,
+          47,
+          58,
+          52
+        ]
+      },
+      {
+        "id": "TR2.3",
+        "kind": "N",
+        "mode": "split",
+        "section": "§4 · pp.5–6",
+        "method": "同类进程可能有不同复制属性",
+        "element": "Replicated With Raft / Non-replicated",
+        "why": "相近外形用内部符号区分，右侧复现符号作图例。",
+        "region": [
+          63,
+          54,
+          36,
+          38
+        ]
+      }
+    ]
+  },
+  {
+    "id": "TR3",
+    "title": "Treebeard: A Scalable and Fault Tolerant ORAM Datastore",
+    "venue": "USENIX Security",
+    "year": 2025,
+    "page": 6,
+    "figure": 3,
+    "image": "figures/TR3.png",
+    "url": "https://www.usenix.org/conference/usenixsecurity25/presentation/setayesh",
+    "pdf_local": "legacy-figure-library-v1.0/papers/Treebeard.pdf",
+    "caption": "一次请求如何穿过多层",
+    "findings": [
+      "用一次操作中的少量标识演示内容去向。顶层结构沿用图 2 的相对顺序。",
+      "编号帮助复原请求过程，表中示意值不代表系统容量。两列不等于两种实现。"
+    ],
+    "mapping": [
+      {
+        "id": "TR3.1",
+        "kind": "R",
+        "mode": "drawn",
+        "section": "§5 · p.6",
+        "method": "把请求分配给不同处理实例",
+        "element": "Router / Stash 1 / Stash 2",
+        "why": "底部入口居中，两组字母置于分支旁，按实例分列。",
+        "region": [
+          23,
+          60,
+          53,
+          38
+        ]
+      },
+      {
+        "id": "TR3.2",
+        "kind": "N",
+        "mode": "split",
+        "section": "§5 · p.6",
+        "method": "用位置表保留请求与目标位置的对应",
+        "element": "Position Map × 2",
+        "why": "并列微型表保留键和位置，重复表头使读者可横向比较。",
+        "region": [
+          21,
+          41,
+          51,
+          29
+        ]
+      },
+      {
+        "id": "TR3.3",
+        "kind": "R",
+        "mode": "drawn",
+        "section": "§5 · p.6",
+        "method": "把各批次的请求送往存储并接回结果",
+        "element": "ORAM / S1 / S2",
+        "why": "上部两组平行方向箭头，外侧单独编号返回。",
+        "region": [
+          17,
+          0,
+          65,
+          48
+        ]
+      }
+    ]
+  },
+  {
+    "id": "OP2",
+    "title": "A Comprehensive Formal Security Analysis of OPC UA",
+    "venue": "USENIX Security",
+    "year": 2025,
+    "page": 4,
+    "figure": 2,
+    "image": "figures/OP2.png",
+    "url": "https://www.usenix.org/conference/usenixsecurity25/presentation/diemunsch",
+    "pdf_local": "legacy-figure-library-v1.0/papers/OPC-UA.pdf",
+    "caption": "会话生命周期与状态内更新",
+    "findings": [
+      "通过三个状态展示随会话进展而增加的上下文，用自环标记留在本状态的操作。",
+      "这是论文分析的协议对象。自环表示抽象状态类别不变，内部值仍可更新。"
+    ],
+    "mapping": [
+      {
+        "id": "OP2.1",
+        "kind": "N",
+        "mode": "split",
+        "section": "§2.1 · pp.3–4",
+        "method": "不同阶段保留不同上下文",
+        "element": "三个带变量的圆节点",
+        "why": "圆内只列本状态保留的变量，名称变化可直接对照。",
+        "region": [
+          11,
+          40,
+          67,
+          58
+        ]
+      },
+      {
+        "id": "OP2.2",
+        "kind": "R",
+        "mode": "drawn",
+        "section": "§2.1 · p.4",
+        "method": "创建和激活改变状态",
+        "element": "Create / Activate",
+        "why": "向右主线只写事件短名，状态由两端说明。",
+        "region": [
+          19,
+          50,
+          55,
+          46
+        ]
+      },
+      {
+        "id": "OP2.3",
+        "kind": "R",
+        "mode": "drawn",
+        "section": "§2.1 · p.4",
+        "method": "更新后仍属于当前状态类别",
+        "element": "Reopen / ReActivate / Switch",
+        "why": "更新操作用节点外的自环承载，文字靠近对应弧线。",
+        "region": [
+          12,
+          0,
+          87,
+          48
+        ]
+      }
+    ]
+  },
+  {
+    "id": "OP4",
+    "title": "A Comprehensive Formal Security Analysis of OPC UA",
+    "venue": "USENIX Security",
+    "year": 2025,
+    "page": 5,
+    "figure": 4,
+    "image": "figures/OP4.png",
+    "url": "https://www.usenix.org/conference/usenixsecurity25/presentation/diemunsch",
+    "pdf_local": "legacy-figure-library-v1.0/papers/OPC-UA.pdf",
+    "caption": "两方的多轮请求与响应",
+    "findings": [
+      "用两条参与方生命线把建立会话和后续请求的顺序放在同一个纵向时间轴上。",
+      "该图服务于协议描述。消息名说明动作，时间轴没有时延刻度。"
+    ],
+    "mapping": [
+      {
+        "id": "OP4.1",
+        "kind": "G",
+        "mode": "implicit",
+        "section": "§2.2.2 · p.5",
+        "method": "区分客户端和服务端",
+        "element": "Client / Server",
+        "why": "顶部身份标签与垂直线对应，整图无需重复写发送方。",
+        "region": [
+          0,
+          1,
+          100,
+          19
+        ]
+      },
+      {
+        "id": "OP4.2",
+        "kind": "R",
+        "mode": "drawn",
+        "section": "§2.2.2 · p.5",
+        "method": "先建立，再激活会话",
+        "element": "Create / Activ",
+        "why": "每一轮用独立的横向来回箭头表示，保持同一对端点。",
+        "region": [
+          10,
+          14,
+          80,
+          53
+        ]
+      },
+      {
+        "id": "OP4.3",
+        "kind": "R",
+        "mode": "drawn",
+        "section": "§2.2.2 · p.5",
+        "method": "后续业务消息成对出现",
+        "element": "UserRequest / UserResponse",
+        "why": "底部两条箭头保持方向对照，负载片段局部着色。",
+        "region": [
+          10,
+          65,
+          80,
+          30
+        ]
+      }
+    ]
+  },
+  {
+    "id": "GS2",
+    "title": "GraphSPD: Graph-Based Security Patch Detection with Enriched Code Semantics",
+    "venue": "IEEE S&P",
+    "year": 2023,
+    "page": 4,
+    "figure": 2,
+    "image": "figures/GS2.png",
+    "url": "https://doi.org/10.1109/sp46215.2023.10179479",
+    "pdf_local": "legacy-figure-library-v1.0/papers/GraphSPD.pdf",
+    "caption": "两版材料的并行对照与合并",
+    "findings": [
+      "前后版本经历对应步骤，在建图之后合并，最后收成一个输出。",
+      "双轨表示版本对应。没有运行时并发或两路耗时相等的证据。"
+    ],
+    "mapping": [
+      {
+        "id": "GS2.1",
+        "kind": "G",
+        "mode": "implicit",
+        "section": "§IV-A · p.4",
+        "method": "为前后两个版本分别构造表示",
+        "element": "Pre-patch / Post-patch",
+        "why": "上下两行保持相同节点类型与列序，阶段注释放在上方。",
+        "region": [
+          15,
+          0,
+          43,
+          99
+        ]
+      },
+      {
+        "id": "GS2.2",
+        "kind": "R",
+        "mode": "drawn",
+        "section": "§IV-B · p.5",
+        "method": "把成对的表示合成一份中间结果",
+        "element": "Intermediate complete PatchCPGs",
+        "why": "两支斜线进入同一个节点，合并后恢复单线。",
+        "region": [
+          52,
+          12,
+          30,
+          80
+        ]
+      },
+      {
+        "id": "GS2.3",
+        "kind": "N",
+        "mode": "edge",
+        "section": "§IV-C · p.5",
+        "method": "在合并后的表示上做进一步筛选",
+        "element": "Step 3 / slicing",
+        "why": "过程压为线上动词说明，最终工件保留独立名称。",
+        "region": [
+          76,
+          0,
+          24,
+          92
+        ]
+      }
+    ]
+  },
+  {
+    "id": "GS4",
+    "title": "GraphSPD: Graph-Based Security Patch Detection with Enriched Code Semantics",
+    "venue": "IEEE S&P",
+    "year": 2023,
+    "page": 7,
+    "figure": 4,
+    "image": "figures/GS4.png",
+    "url": "https://doi.org/10.1109/sp46215.2023.10179479",
+    "pdf_local": "legacy-figure-library-v1.0/papers/GraphSPD.pdf",
+    "caption": "从图表示到向量与判别结果",
+    "findings": [
+      "通过图、重复层片、向量和输出符号的形态切换，压缩展示模型的处理过程。",
+      "节点和层片均为示意，不能反推实际维数、层数或模型性能。"
+    ],
+    "mapping": [
+      {
+        "id": "GS4.1",
+        "kind": "N",
+        "mode": "own",
+        "section": "§V-A · p.6",
+        "method": "保留图中节点和边两类属性",
+        "element": "Embedded PatchCPG",
+        "why": "小图旁分别附节点和边的向量示意，标出归属。",
+        "region": [
+          0,
+          0,
+          23,
+          99
+        ]
+      },
+      {
+        "id": "GS4.2",
+        "kind": "N",
+        "mode": "merged",
+        "section": "§V-B · p.7",
+        "method": "多次图卷积提取表示",
+        "element": "Graph Convolution",
+        "why": "多张偏移的图形薄片代替逐层展开，重复外形传达同类计算。",
+        "region": [
+          23,
+          0,
+          25,
+          99
+        ]
+      },
+      {
+        "id": "GS4.3",
+        "kind": "R",
+        "mode": "drawn",
+        "section": "§V-B · p.7",
+        "method": "将图表示转成向量并交给分类层",
+        "element": "Graph Embedding → Multi-Layer Perceptron",
+        "why": "窄向量置于两种计算之间，下一步改用节点网格，输出独立放在最右。",
+        "region": [
+          47,
+          0,
+          53,
+          99
+        ]
+      }
+    ]
+  }
+]

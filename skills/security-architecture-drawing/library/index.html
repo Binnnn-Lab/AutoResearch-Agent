@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>论文架构图组件库</title>
+<link rel="stylesheet" href="catalog.css">
+<script src="catalog.js" defer></script>
+<script src="svg-drawing.js" defer></script>
+<script src="component-previews.js" defer></script>
+<script src="workbench-model.js" defer></script>
+<script src="author.js" defer></script>
+<script src="workbench-ui.js" defer></script>
+<script src="catalog-ui.js" defer></script>
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap mast">
+    <div><div class="brand"><span aria-hidden="true">◫</span> 论文架构图</div><h1>组件库与工作台</h1><p>按技术关系选画法。对照真实论文，再组装自己的草图。</p></div>
+    <button type="button" class="primary launch" data-go-studio>打开工作台 <span aria-hidden="true">↗</span></button>
+  </div>
+  <nav class="wrap tabs" aria-label="浏览内容">
+    <button type="button" data-tab="cards" aria-pressed="true">绘图组件</button>
+    <button type="button" data-tab="singles" aria-pressed="false">深度候选</button>
+    <button type="button" data-tab="papers" aria-pressed="false">参考论文</button>
+    <button type="button" data-tab="studio" aria-pressed="false">组图工作台</button>
+  </nav>
+</header>
+<main class="wrap">
+  <section id="gallery-panel">
+    <section id="comparison">
+      <div class="section-head"><h2>两路如何交汇？</h2><p>对照结果落点和连线用途</p></div>
+      <div id="comparison-cards" class="comparison-grid"></div>
+    </section>
+    <section class="library-section">
+      <div class="section-head"><h2 id="current-heading">全部组件</h2><p id="count" aria-live="polite"></p></div>
+      <div class="controls">
+        <input id="search" type="search" aria-label="搜索" placeholder="搜索技术关系，例如 离线 在线、抽象语法树、汇聚">
+        <select id="filter" aria-label="分类"></select>
+      </div>
+      <div class="cards" id="results"></div>
+      <button class="small-button" id="next" type="button" hidden>显示更多</button>
+    </section>
+  </section>
+  <section id="studio-panel" hidden aria-label="组图工作台">
+    <div class="studio-nav">
+      <div><h2>组图工作台</h2><p>拖动模块定位，点击模块编辑。连线在右侧指定起点、终点和载荷。</p></div>
+      <div class="actions"><button type="button" class="small-button" id="load-example">载入论文示例</button><button type="button" class="small-button" id="blank-draft">新建空白草图</button></div>
+    </div>
+    <div class="studio-grid">
+      <div class="studio-main">
+        <div class="canvas-toolbar">
+          <label class="grow">草图名称<input id="draft-title" maxlength="90"></label>
+          <label>布局<select id="figure-layout"></select></label>
+          <label>配色<select id="figure-theme"></select></label>
+          <label class="width-field">栏宽（mm）<input id="figure-width" type="number" min="45" max="250" step="0.5"></label>
+        </div>
+        <div class="draft-choice"><select id="draft-options" aria-label="切换 Agent 草案" hidden></select></div>
+        <div class="canvas-area" id="diagram-canvas"></div>
+        <div class="canvas-bottom">
+          <button type="button" class="primary" id="save-svg">导出 SVG</button>
+          <button type="button" class="small-button" id="print-vector">打印为 PDF</button>
+          <button type="button" class="small-button" id="save-json">导出草案 JSON</button>
+        </div>
+        <p class="feedback" role="status" id="studio-status"></p>
+        <p class="rationale" id="studio-rationale" hidden></p>
+      </div>
+      <aside class="editor" aria-label="草图编辑器">
+        <div class="panel-heading"><h3>模块</h3><button type="button" class="small-button" id="add-node">添加模块</button></div>
+        <select id="node-picker" aria-label="选中模块"></select>
+        <fieldset id="node-form">
+          <label>名称<textarea id="node-label" rows="2" maxlength="90"></textarea></label>
+          <div class="row">
+            <label>画法<select id="node-shape"></select></label>
+            <label>强调<select id="node-tone"><option value="">常规</option><option value="accent">核心</option><option value="alt">对照</option></select></label>
+          </div>
+          <button type="button" class="link-button danger" id="delete-node">移除选中模块</button>
+        </fieldset>
+        <details open>
+          <summary>连线</summary>
+          <div class="row"><label>起点<select id="edge-from"></select></label><label>终点<select id="edge-to"></select></label></div>
+          <div class="row"><label>载荷 / 条件<input id="edge-label" maxlength="60"></label><label>线型<select id="edge-kind"></select></label></div>
+          <button type="button" class="small-button" id="edge-edit">添加连线</button>
+          <ul id="edge-list" class="edit-list"></ul>
+        </details>
+        <details>
+          <summary>分区</summary>
+          <p class="muted">在选中模块周围加分区，可编辑名称、位置和尺寸。</p>
+          <button type="button" class="small-button" id="add-group">添加分区</button>
+          <ul id="group-list" class="edit-list"></ul>
+        </details>
+        <details>
+          <summary>已用组件与来源</summary>
+          <ul id="active-components" class="active-list"></ul>
+        </details>
+      </aside>
+    </div>
+    <div class="studio-tools">
+      <section class="tool-panel"><h3>按阅读任务推荐</h3>
+        <select id="design-intent" aria-label="读者需要理解什么">
+          <option value="">展示主要流程和贡献</option>
+          <option value="compare">比较独立的替代方案</option>
+          <option value="evidence">把两类证据一起检查</option>
+          <option value="consumer">同一个模块分别使用两路产物</option>
+          <option value="offline">分清准备与执行阶段</option>
+          <option value="messages">跟踪多个角色的消息</option>
+          <option value="feedback">区分反馈和退出条件</option>
+          <option value="overview">展开一个关键模块</option>
+          <option value="hierarchy">说明父子结构或依赖</option>
+        </select>
+        <div id="studio-recommendations" class="reco-list"></div>
+      </section>
+      <section class="tool-panel"><h3>从论文生成草案</h3>
+        <p class="muted">把论文正文与提示词交给 Agent。可直接打开返回的 HTML 修改图，也可在这里导入作者版 JSON 或旧草案。</p>
+        <div class="actions"><button type="button" class="small-button" id="copy-agent">复制 Agent 提示词</button><button type="button" class="small-button" id="import-draft">导入 JSON 文件</button></div>
+        <input type="file" id="draft-file" accept=".json,application/json" hidden>
+        <textarea id="agent-prompt" rows="5" aria-label="Agent 提示词" readonly hidden></textarea>
+        <label>或粘贴草案 JSON<textarea id="agent-json" rows="5" spellcheck="false" placeholder="{ &quot;drafts&quot;: [...] }"></textarea></label>
+        <button type="button" class="primary" id="read-agent-json">载入草案</button>
+        <p><a href="../references/author.md">查看导入字段与示例</a></p>
+      </section>
+    </div>
+  </section>
+</main>
+</body>
+</html>
